@@ -1,0 +1,553 @@
+C251 COMPILER V5.60.0,  pit_timer                                                          30/01/26  01:30:36  PAGE 1   
+
+
+C251 COMPILER V5.60.0, COMPILATION OF MODULE pit_timer
+OBJECT MODULE PLACED IN .\Out_File\pit_timer.obj
+COMPILER INVOKED BY: D:\keil5\C251\BIN\C251.EXE ..\..\bldc\pit_timer.c XSMALL INTR2 UNSIGNED_CHAR WARNINGLEVEL(3) BROWSE
+                    - INCDIR(..\..\Libraries\libraries;..\..\Libraries\seekfree_libraries;..\..\Libraries\seekfree_peripheral;..\..\bldc;..\C
+                    -ODE;..\USER\inc;..\USER\src) DEBUG PRINT(.\Out_File\pit_timer.lst) OBJECT(.\Out_File\pit_timer.obj) 
+
+stmt  level    source
+
+    1          /********************************************************************************************************
+             -*************
+    2           * COPYRIGHT NOTICE
+    3           * Copyright (c) 2020,逐飞科技
+    4           * All rights reserved.
+    5           * 技术讨论QQ群：一群：179029047(已满)  二群：244861897(已满)  三群：824575535
+    6           *
+    7           * 以下所有内容版权均属逐飞科技所有，未经允许不得用于商业用途，
+    8           * 欢迎各位使用并传播本程序，修改内容时必须保留逐飞科技的版权声明。
+    9           *
+   10           * @file                pit_timer
+   11           * @company                     成都逐飞科技有限公司
+   12           * @author              逐飞科技(QQ790875685)
+   13           * @version             查看doc内version文件 版本说明
+   14           * @Software            MDK FOR C251 V5.60
+   15           * @Target core         STC32G12K128
+   16           * @Taobao              https://seekfree.taobao.com/
+   17           * @date                2024-01-22
+   18           ********************************************************************************************************
+             -************/
+   19          
+   20          #include "zf_tim.h"
+   21          #include "zf_gpio.h"
+   22          #include "zf_delay.h"
+   23          #include "bldc_config.h"
+   24          #include "pwm_out.h"
+   25          #include "signal_input.h"
+   26          #include "motor_control.h"
+   27          #include "battery.h"
+   28          #include "pit_timer.h"
+   29          #include "comparator.h"
+   30          #include "motor_control.h"
+   31          #include "board.h"
+   32          #include "sine_control.h"
+   33          
+   34          
+   35          #pragma warning disable = 183
+   36          
+   37          
+   38          #define LED_PIN P44
+   39          
+   40          uint32 pit_count = 0;
+   41          
+   42          //-------------------------------------------------------------------------------------------------------
+             -------------
+   43          //  @brief      LED灯光控制
+   44          //  @param      void
+   45          //  @return     void
+   46          //  @since      v1.0
+   47          //  Sample usage:
+   48          //-------------------------------------------------------------------------------------------------------
+             -------------
+   49          void led_control(void)
+   50          {
+   51   1          // LED状态显示
+   52   1          if(BYTE_LOW_VOLTAGE == motor.run_flag)
+   53   1          {
+C251 COMPILER V5.60.0,  pit_timer                                                          30/01/26  01:30:36  PAGE 2   
+
+   54   2              // 电池电压过低，LED慢闪 短亮
+   55   2              if(0 == (pit_count%10000))
+   56   2              {
+   57   3                  LED_PIN = 0;
+   58   3              }
+   59   2              else if(1000 == (pit_count%10000))
+   60   2              {
+   61   3                  LED_PIN = 1;
+   62   3              }
+   63   2          }
+   64   1          else if(motor.restart_delay)
+   65   1          {
+   66   2              // 由于堵转导致停止 LED快闪
+   67   2              if(0 == (pit_count%500))
+   68   2              {
+   69   3                  LED_PIN = !LED_PIN;
+   70   3              }
+   71   2          }
+   72   1          else if(MOTOR_IDLE == motor.run_flag)
+   73   1          {
+   74   2              // 停止 LED慢闪
+   75   2              if(0 == (pit_count%10000))
+   76   2              {
+   77   3                  LED_PIN = !LED_PIN;
+   78   3              }
+   79   2          }
+   80   1          else if(MOTOR_START == motor.run_flag)
+   81   1          {
+   82   2              // 正在启动 LED较慢闪
+   83   2              if(0 == (pit_count%5000))
+   84   2              {
+   85   3                  LED_PIN = !LED_PIN;
+   86   3              }
+   87   2          }
+   88   1          else if(MOTOR_OPEN_LOOP == motor.run_flag)
+   89   1          {
+   90   2              // 启动后继续维持一段时间 较快闪烁
+   91   2              if(0 == (pit_count%1000))
+   92   2              {
+   93   3                  LED_PIN = !LED_PIN;
+   94   3              }
+   95   2          }
+   96   1          else if(MOTOR_CLOSE_LOOP == motor.run_flag)
+   97   1          {
+   98   2              // 正常运行 LED常亮
+   99   2              LED_PIN = 0;
+  100   2          }
+  101   1      }
+  102          
+  103          void pit_motor_control()
+  104          {
+  105   1      
+  106   1          static uint8 gpio_state = 0;
+  107   1          static uint16 stall_time_out_check = 0;
+  108   1              
+  109   1          uint8 pin_state = 0;
+  110   1              static uint8 oled_pin_state = 0;
+  111   1              
+  112   1          switch(motor.run_flag)
+  113   1          {
+  114   2                      case MOTOR_START:
+  115   2                      {
+  116   3                              uint16 sine_delay;
+  117   3                              ET0 = 0;                                        // 关闭定时器0中断
+  118   3                              IE2 = ~0x40;                            // 关闭定时器4中断
+  119   3                              comparator_close_isr();         // 关闭比较器中断
+C251 COMPILER V5.60.0,  pit_timer                                                          30/01/26  01:30:36  PAGE 3   
+
+  120   3                              stall_time_out_check = 0;       // 堵转检测计数器设置为0
+  121   3                              motor.commutation_num = 0;      // 电机换相计数器设置为0
+  122   3                              
+  123   3                              #if BLDC_USE_SINE_START
+  124   3      
+  125   3                              sine_init();
+  126   3                              do
+  127   3                              {
+  128   4                                      sine_start(BLDC_SINE_START_DUTY);
+  129   4                                      
+  130   4                                      T4T3M &= ~0x80; // 停止定时器
+  131   4                                      T4L = 0;
+  132   4                                      T4H = 0;
+  133   4                                      T4T3M |= 0x80;  // 开启定时器
+  134   4                                      
+  135   4                                      sine_delay = 420 / BLDC_POLES;
+  136   4                                      while(((T4H << 8) | T4L) < sine_delay);
+  137   4                              }while(motor_a_position != 0);
+  138   3                              
+  139   3                              motor.step = 2;
+  140   3                              motor.commutation_time[0] = 6000;
+  141   3                              motor.commutation_time[1] = 6000;
+  142   3                              motor.commutation_time[2] = 6000;
+  143   3                              motor.commutation_time[3] = 6000;
+  144   3                              motor.commutation_time[4] = 6000;
+  145   3                              motor.commutation_time[5] = 6000;
+  146   3                              motor.commutation_time_sum = motor.commutation_time[0] + motor.commutation_time[1] + motor.commutation
+             -_time[2] + \
+  147   3                                                                                       motor.commutation_time[3] + motor.commutation_time[4] + motor.commutation_time[5] ;
+  148   3                              motor.filter_commutation_time_sum = motor.commutation_time_sum;
+  149   3                              // 清空定时器计数器值
+  150   3                              T4T3M &= ~0x80; // 停止定时器
+  151   3                              T4L = 0;
+  152   3                              T4H = 0;
+  153   3                              T4T3M |= 0x80;  // 开启定时器
+  154   3                              
+  155   3                              IE2 &= ~0x20;   // 关闭定时器3中断
+  156   3                              
+  157   3      
+  158   3                              motor.run_flag = MOTOR_OPEN_LOOP;
+  159   3      
+  160   3                              // 换相
+  161   3                              motor_next_step();
+  162   3                              motor_commutation();
+  163   3                               
+  164   3                              
+  165   3                              // 设置占空比
+  166   3                              motor.duty_register = motor.duty;       
+  167   3                              if(motor.commutation_num < (BLDC_CLOSE_LOOP_WAIT))
+  168   3                  {
+  169   4                       if (motor.duty_register < BLDC_PWM_DEADTIME)
+  170   4                       {
+  171   5                           motor.duty_register = BLDC_PWM_DEADTIME;
+  172   5                       }
+  173   4                       if (motor.duty_register > (BLDC_MAX_DUTY / 10 + BLDC_PWM_DEADTIME))
+  174   4                       {
+  175   5                           motor.duty_register = BLDC_MAX_DUTY / 10 + BLDC_PWM_DEADTIME;
+  176   5                       }
+  177   4                  }
+  178   3                              pwm_out_duty_update(motor.duty_register);
+  179   3                              
+  180   3                              #else
+               
+                                       // 设置启动占空比
+                                       motor.duty_register = motor.duty;//((float)BLDC_START_VOLTAGE * BLDC_MAX_DUTY / ((float)battery_voltag
+             -e/1000));
+C251 COMPILER V5.60.0,  pit_timer                                                          30/01/26  01:30:36  PAGE 4   
+
+                                       pwm_out_duty_update(motor.duty_register);
+                                       if(((T4H << 8) | T4L) > 20*1000)
+                                       {
+                                               motor.commutation_time[0] = 6000;
+                                               motor.commutation_time[1] = 6000;
+                                               motor.commutation_time[2] = 6000;
+                                               motor.commutation_time[3] = 6000;
+                                               motor.commutation_time[4] = 6000;
+                                               motor.commutation_time[5] = 6000;
+                                               motor.commutation_time_sum = motor.commutation_time[0] + motor.commutation_time[1] + motor.commutatio
+             -n_time[2] + \
+                                                                                                        motor.commutation_time[3] + motor.commutation_time[4] + motor.commutation_time[5] ;
+                                               motor.filter_commutation_time_sum = motor.commutation_time_sum;
+                                               // 清空定时器计数器值
+                                               T4T3M &= ~0x80; // 停止定时器
+                                               T4L = 0;
+                                               T4H = 0;
+                                               T4T3M |= 0x80;  // 开启定时器
+                                               
+                                               IE2 &= ~0x20;   // 关闭定时器3中断
+                                               
+                                               motor_next_step();
+                                               motor_commutation();
+                                               motor.run_flag = MOTOR_OPEN_LOOP;
+                                       }
+                                       #endif
+  209   3                      }
+  210   2                      break;
+  211   2                      case MOTOR_OPEN_LOOP:
+  212   2                      {
+  213   3                              uint8 motor_next_step_flag = 0;
+  214   3                              uint16 temp_commutation_time = (T4H << 8) | T4L;
+  215   3                              // 通过位移的方式，将电平数据存入变量中
+  216   3                              gpio_state = (gpio_state << 1) | (CMPCR1 & 0x01);
+  217   3                              if (!(motor.step % 2))
+  218   3                              {
+  219   4                                      //下降沿
+  220   4                                      if(gpio_state == 0)
+  221   4                                      {
+  222   5                                              motor_next_step_flag = 1;
+  223   5      //                                      gpio_state = 0x0F;
+  224   5                                      }
+  225   4                              }
+  226   3                              else
+  227   3                              {
+  228   4                                      // 上升沿
+  229   4                                      if(gpio_state == 0xFF)
+  230   4                                      {
+  231   5                                              motor_next_step_flag = 1;
+  232   5      //                                      gpio_state = 0xF0;
+  233   5                                      }
+  234   4                              }
+  235   3                              
+  236   3                              if(motor_next_step_flag)
+  237   3                              {
+  238   4                                      T4T3M &= ~0x80; // 停止定时器
+  239   4                                      T4L = 0;
+  240   4                                      T4H = 0;
+  241   4                                      T4T3M |= 0x80;  // 开启定时器
+  242   4                                      // 堵转计数清空
+  243   4                                      stall_time_out_check = 0;
+  244   4                                      // 去掉最早的数据
+  245   4                                      motor.commutation_time_sum -= motor.commutation_time[motor.step];
+  246   4                                      // 保存换相时间
+  247   4                                      motor.commutation_time[motor.step] = temp_commutation_time;
+  248   4                                      // 叠加新的换相时间，求6次换相总时长
+C251 COMPILER V5.60.0,  pit_timer                                                          30/01/26  01:30:36  PAGE 5   
+
+  249   4                                      motor.commutation_time_sum += motor.commutation_time[motor.step];
+  250   4                                      // 换相次数增加一
+  251   4                                      motor.commutation_num++;
+  252   4                                      // 一阶低通滤波
+  253   4                                      motor.filter_commutation_time_sum = (motor.filter_commutation_time_sum * 3 + motor.commutation_time_s
+             -um * 1) >> 2;
+  254   4                                      // 等待15度
+  255   4                                      while(((T4H << 8) | T4L) < (motor.filter_commutation_time_sum / 24));
+  256   4                                      // 电机step加一
+  257   4                                      motor_next_step();
+  258   4                                      // 电机换相
+  259   4                                      motor_commutation();
+  260   4                              }
+  261   3                              else
+  262   3                              {
+  263   4                                      // 堵转检测
+  264   4                                      if((10 * 200) < stall_time_out_check++)
+  265   4                                      {
+  266   5                                              stall_time_out_check = 0;
+  267   5                                              motor.commutation_num = 0;
+  268   5                                              motor.run_flag = MOTOR_STOP_STALL;
+  269   5                                      }
+  270   4                              }
+  271   3                              
+  272   3                              // 闭环状态切换
+  273   3                              //if((motor.commutation_num > (BLDC_OPEN_LOOP_WAIT)) && (motor.filter_commutation_time_sum < 30000))
+  274   3                              if(motor.commutation_num > BLDC_OPEN_LOOP_WAIT)
+  275   3                              {
+  276   4                                      // 清空计数器
+  277   4                                      motor.commutation_failed_num = 0;
+  278   4                                      // 清除一些变量
+  279   4                                      motor.commutation_num = 0;
+  280   4                                      stall_time_out_check = 0;
+  281   4                                      // 打开比较器中断
+  282   4                                      comparator_open_isr();
+  283   4                                      // 使能定时器4中断
+  284   4                                      IE2 |= 0x40;
+  285   4                                      // 使能定时器4
+  286   4                                      T4T3M |= 0x80;
+  287   4                                      // 切换为闭环状态
+  288   4                                      motor.run_flag = MOTOR_CLOSE_LOOP;
+  289   4                              }
+  290   3                              
+  291   3                              // 超过20ms没有检测到跳变，则从进入电机开始状态
+  292   3                              if(((T4H << 8) | T4L) > 20*1000)
+  293   3                              {
+  294   4                                      T4T3M &= ~0x80; // 停止定时器
+  295   4                                      T4L = 0;
+  296   4                                      T4H = 0;
+  297   4                                      T4T3M |= 0x80;  // 开启定时器
+  298   4                                      // 电机step加一
+  299   4                                      motor_next_step();
+  300   4                                      // 电机换相
+  301   4                                      motor_commutation();
+  302   4                                      motor.run_flag = MOTOR_START;
+  303   4                              }
+  304   3                      }
+  305   2                      break;
+  306   2                      case MOTOR_CLOSE_LOOP:
+  307   2                      {
+  308   3                              pin_state = (CMPCR1 & 0x01);
+  309   3                              // 通过PA2引脚的电平状态，进行堵转检测
+  310   3                              if(oled_pin_state != pin_state)
+  311   3                              {
+  312   4                                      stall_time_out_check = 0;
+  313   4                                      oled_pin_state = pin_state;
+C251 COMPILER V5.60.0,  pit_timer                                                          30/01/26  01:30:36  PAGE 6   
+
+  314   4                              }
+  315   3                              else
+  316   3                              {
+  317   4                                      // 如果引脚一直是一个状态，且超过了 BLDC_STALL_TIME_OUT ms 则认为堵转了
+  318   4                                      if(stall_time_out_check++ > (10 * 200))          // 10KHZ，0.1ms计数一次
+  319   4                                      {
+  320   5                                              stall_time_out_check = 0;
+  321   5                                              motor.run_flag = MOTOR_STOP_STALL;
+  322   5                                      }
+  323   4                              }
+  324   3                              
+  325   3                              // 闭环缓慢加速         
+  326   3                              if(motor.commutation_num < (BLDC_CLOSE_LOOP_WAIT))
+  327   3                  {
+  328   4                       if (motor.duty_register < BLDC_PWM_DEADTIME)
+  329   4                       {
+  330   5                           motor.duty_register = BLDC_PWM_DEADTIME;
+  331   5                       }
+  332   4                       if (motor.duty_register > (BLDC_MAX_DUTY / 10 + BLDC_PWM_DEADTIME))
+  333   4                       {
+  334   5                           motor.duty_register = BLDC_MAX_DUTY / 10 + BLDC_PWM_DEADTIME;
+  335   5                       }
+  336   4                  }
+  337   3                              
+  338   3      
+  339   3                              // 缓慢加减速
+  340   3                              // BLDC_MAX_DUTY = 1458 
+  341   3                              // 50us进一次PIT中断，一毫秒进20次。
+  342   3                              // 如果每一次进来，就修改一次duty的值，那么72ms就能从0拉到100
+  343   3                              if((motor.duty_register != motor.duty) && (pit_count % BLDC_SPEED_INCREMENTAL == 0))
+  344   3                              {
+  345   4                                      if(motor.duty > motor.duty_register)
+  346   4                                      {
+  347   5                                              motor.duty_register ++;
+  348   5                                              if(BLDC_MAX_DUTY < motor.duty_register)
+  349   5                                              {
+  350   6                                                      motor.duty_register = BLDC_MAX_DUTY;
+  351   6                                              }
+  352   5                                      }
+  353   4                                      else
+  354   4                                      {
+  355   5                                              motor.duty_register--;
+  356   5                                              if (motor.duty_register < BLDC_PWM_DEADTIME)
+  357   5                                              {
+  358   6                                                      motor.duty_register = BLDC_PWM_DEADTIME;
+  359   6                                              }
+  360   5                                      }
+  361   4                                      
+  362   4      //                              // 只有在减速的时候打开互补PWM
+  363   4      //                              if((int16)((int16)motor.duty_register - (int16)motor.duty) >= (BLDC_MAX_DUTY >> 4))
+  364   4      //                              {
+  365   4      //                                      g_use_complementary = 1;
+  366   4      //                              }
+  367   4      //                              else
+  368   4      //                              {
+  369   4      //                                      g_use_complementary = 0;
+  370   4      //                              }
+  371   4                                      
+  372   4                                      pwm_out_duty_update(motor.duty_register);
+  373   4                              }
+  374   3                              
+  375   3              
+  376   3                      }
+  377   2                      break;
+  378   2                      case MOTOR_STOP_STALL:
+  379   2                      {
+C251 COMPILER V5.60.0,  pit_timer                                                          30/01/26  01:30:36  PAGE 7   
+
+  380   3                              motor_stop();
+  381   3                              IE2 = ~0x40;                            // 关闭定时器4中断
+  382   3                              comparator_close_isr();         // 关闭比较器中断
+  383   3                              motor.run_flag = MOTOR_RESTART;
+  384   3                              motor.restart_delay = BLDC_START_DELAY;
+  385   3                      }
+  386   2                      break;
+  387   2                      case MOTOR_RESTART:
+  388   2                      {
+  389   3                              if(motor.restart_delay)
+  390   3                              {
+  391   4                                      // 延时启动时间减减
+  392   4                                      motor.restart_delay--;
+  393   4                              }
+  394   3                              else
+  395   3                              {
+  396   4                                      motor.run_flag = MOTOR_IDLE;
+  397   4                              }
+  398   3                      }
+  399   2                      break;
+  400   2                      case MOTOR_IDLE:
+  401   2                      case BYTE_LOW_VOLTAGE:
+  402   2                      {
+  403   3                              ET0 = 0;                                        // 关闭定时器0中断
+  404   3                              IE2 = ~0x40;                            // 关闭定时器4中断
+  405   3                              comparator_close_isr();         // 关闭比较器中断
+  406   3                              motor_stop();
+  407   3                      }
+  408   2                      break;
+  409   2          }
+  410   1      }
+  411          
+  412          //-------------------------------------------------------------------------------------------------------
+             -------------
+  413          //  @brief      定时器1中断
+  414          //  @param      void
+  415          //  @return     void
+  416          //  @since      v1.0
+  417          //  Sample usage:
+  418          //-------------------------------------------------------------------------------------------------------
+             -------------
+  419          void TM1_Isr() interrupt 3
+  420          {
+  421   1          pit_count++;
+  422   1          if(battery_voltage_get())
+  423   1          {
+  424   2              motor.run_flag = BYTE_LOW_VOLTAGE;
+  425   2          }
+  426   1          // 电池电压检测为最高优先级，当电压过低，就不转
+  427   1          if(motor.run_flag != BYTE_LOW_VOLTAGE)
+  428   1          {
+  429   2              // 输入的占空比为0，则为空闲状态
+  430   2              if(motor.duty == 0)
+  431   2              {
+  432   3                  motor.run_flag = MOTOR_IDLE;
+  433   3              }
+  434   2              else
+  435   2              {
+  436   3                  // 输入的占空比不为0，则从空闲状态转为电机开始
+  437   3                  if(motor.run_flag == MOTOR_IDLE)
+  438   3                  {
+  439   4                      motor.run_flag = MOTOR_START;
+  440   4                  }
+  441   3              }
+  442   2          }
+  443   1          led_control();
+C251 COMPILER V5.60.0,  pit_timer                                                          30/01/26  01:30:36  PAGE 8   
+
+  444   1          pit_motor_control();
+  445   1      }
+  446          
+  447          //-------------------------------------------------------------------------------------------------------
+             -------------
+  448          //  @brief      周期定时器初始化
+  449          //  @param      void
+  450          //  @return     void
+  451          //  @since      v1.0
+  452          //  Sample usage:
+  453          //-------------------------------------------------------------------------------------------------------
+             -------------
+  454          void pit_timer_init(void)
+  455          {
+  456   1              uint8 freq_div = 0;                
+  457   1          uint16 period_temp = 0;               
+  458   1          uint16 temp = 0;
+  459   1              uint16 tim_us = 50;             // 设置为0.5ms中断一次,200hz频率
+  460   1      
+  461   1              AUXR |= 0x40;                                                                                                   // 设置为1T模式
+  462   1              freq_div = ((tim_us * sys_clk / 1000000) / (1 << 15));          // 计算预分频
+  463   1              period_temp = ((tim_us * sys_clk / 1000000) / (freq_div + 1));  // 计算自动重装载值
+  464   1              temp = (uint16)65536 - period_temp;
+  465   1      
+  466   1              TM1PS = freq_div;       // 设置分频值
+  467   1              TMOD |= 0x00;           // 模式 0
+  468   1              TL1 = temp;
+  469   1              TH1 = temp >> 8;
+  470   1              TR1 = 1;                        // 启动定时器
+  471   1              ET1 = 1;                        // 使能定时器中断
+  472   1              
+  473   1              pit_count = 0;
+  474   1          motor.run_flag = MOTOR_IDLE;
+  475   1      }
+  476          
+  477          //-------------------------------------------------------------------------------------------------------
+             -------------
+  478          //  @brief      LED初始化
+  479          //  @param      void
+  480          //  @return     void
+  481          //  @since      v1.0
+  482          //  Sample usage:
+  483          //-------------------------------------------------------------------------------------------------------
+             -------------
+  484          void led_init(void)
+  485          {
+  486   1          gpio_mode(P4_4, GPO_PP);
+  487   1          LED_PIN = 0;
+  488   1      }
+
+
+Module Information          Static   Overlayable
+------------------------------------------------
+  code size            =      1238     ------
+  ecode size           =    ------     ------
+  data size            =    ------     ------
+  idata size           =    ------     ------
+  pdata size           =    ------     ------
+  xdata size           =    ------     ------
+  xdata-const size     =    ------     ------
+  edata size           =         8     ------
+  bit size             =    ------     ------
+  ebit size            =    ------     ------
+  bitaddressable size  =    ------     ------
+  ebitaddressable size =    ------     ------
+  far data size        =    ------     ------
+  huge data size       =    ------     ------
+C251 COMPILER V5.60.0,  pit_timer                                                          30/01/26  01:30:36  PAGE 9   
+
+  const size           =    ------     ------
+  hconst size          =        24     ------
+End of Module Information.
+
+
+C251 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

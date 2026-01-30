@@ -1,0 +1,139 @@
+C251 COMPILER V5.60.0,  battery                                                            30/01/26  01:30:36  PAGE 1   
+
+
+C251 COMPILER V5.60.0, COMPILATION OF MODULE battery
+OBJECT MODULE PLACED IN .\Out_File\battery.obj
+COMPILER INVOKED BY: D:\keil5\C251\BIN\C251.EXE ..\..\bldc\battery.c XSMALL INTR2 UNSIGNED_CHAR WARNINGLEVEL(3) BROWSE I
+                    -NCDIR(..\..\Libraries\libraries;..\..\Libraries\seekfree_libraries;..\..\Libraries\seekfree_peripheral;..\..\bldc;..\COD
+                    -E;..\USER\inc;..\USER\src) DEBUG PRINT(.\Out_File\battery.lst) OBJECT(.\Out_File\battery.obj) 
+
+stmt  level    source
+
+    1          /********************************************************************************************************
+             -*************
+    2           * COPYRIGHT NOTICE
+    3           * Copyright (c) 2020,逐飞科技
+    4           * All rights reserved.
+    5           * 技术讨论QQ群：一群：179029047(已满)  二群：244861897(已满)  三群：824575535
+    6           *
+    7           * 以下所有内容版权均属逐飞科技所有，未经允许不得用于商业用途，
+    8           * 欢迎各位使用并传播本程序，修改内容时必须保留逐飞科技的版权声明。
+    9           *
+   10           * @file                pit_timer
+   11           * @company                     成都逐飞科技有限公司
+   12           * @author              逐飞科技(QQ790875685)
+   13           * @version             查看doc内version文件 版本说明
+   14           * @Software            MDK FOR C251 V5.60
+   15           * @Target core         STC32G12K128
+   16           * @Taobao              https://seekfree.taobao.com/
+   17           * @date                2024-01-22
+   18           ********************************************************************************************************
+             -************/
+   19          
+   20          #include "zf_adc.h"
+   21          #include "bldc_config.h"
+   22          #include "battery.h"
+   23          #include "zf_gpio.h"
+   24          
+   25          #define ADC_CH          1                                               /* 1~16, ADC转换通道数, 需同步修改 DMA_ADC_CHSW 转换通道 */
+   26          #define ADC_DATA        6                                               /* 6~n, 每个通道ADC转换数据总数, 2*转换次数+4, 需同步修改 DMA_ADC_CFG2 转换次数 *
+             -/
+   27          #define DMA_ADDR        0x800                                   /* DMA数据存放地址 */
+   28          static uint8 xdata adc_dma_buff[ADC_CH][ADC_DATA] _at_ DMA_ADDR;
+   29          
+   30          uint16 battery_voltage;
+   31          
+   32          //-------------------------------------------------------------------------------------------------------
+             -------------
+   33          //  @brief      电池电压获取
+   34          //  @param      void                        
+   35          //  @return     uint8   0-正常 1-电池电压过低          
+   36          //  @since      v1.0
+   37          //  Sample usage:
+   38          //-------------------------------------------------------------------------------------------------------
+             -------------
+   39          uint8 battery_voltage_get(void)
+   40          {
+   41   1          uint16 pin_voltage;
+   42   1          static uint32 low_power_num = 0;
+   43   1          uint16 adc_reg_value;
+   44   1              
+   45   1          adc_reg_value = adc_dma_buff[0][0];
+   46   1          pin_voltage = (uint32)adc_reg_value * 5000 / 256;       // 将ADC值转换为实际的电压
+   47   1          battery_voltage = (uint32)pin_voltage * 57 / 10;            // 根据硬件分压电阻的值计算电池电压
+   48   1              
+   49   1              // 开启下一次ADC_DMA转换
+   50   1              DMA_ADC_CR = 0xc0;
+   51   1              
+   52   1          if((BLDC_MIN_BATTERY > battery_voltage))
+C251 COMPILER V5.60.0,  battery                                                            30/01/26  01:30:36  PAGE 2   
+
+   53   1          {
+   54   2              low_power_num++;
+   55   2              if((2000 ) < (low_power_num / 20))              // 2s都超过电压保护值，则进行停机保护
+   56   2              {
+   57   3                 return 1;   
+   58   3              }
+   59   2          }
+   60   1          else
+   61   1          {
+   62   2              low_power_num = 0;
+   63   2          }
+   64   1      
+   65   1              return 0;
+   66   1      }
+   67          
+   68          //-------------------------------------------------------------------------------------------------------
+             -------------
+   69          //  @brief      电池电压检测初始化
+   70          //  @param      void                        
+   71          //  @return     void          
+   72          //  @since      v1.0
+   73          //  Sample usage:
+   74          //-------------------------------------------------------------------------------------------------------
+             -------------
+   75          void battery_init(void)
+   76          {
+   77   1              
+   78   1              gpio_mode(P0_3, GPI_IMPEDANCE);
+   79   1              
+   80   1              ADC_CONTR = 0x80;                                               // ADC使能
+   81   1              ADCTIM = 0x3f;                                                  // 设置通道选择时间、保持时间、采样时间
+   82   1              ADCCFG = 0x0F;                                                  // 左对齐，ADC转换时间最大
+   83   1      
+   84   1              DMA_ADC_STA = 0x00;
+   85   1              DMA_ADC_CFG = 0x0F;             
+   86   1              DMA_ADC_RXAH = (uint8)(DMA_ADDR >> 8);  //ADC转换数据存储地址
+   87   1              DMA_ADC_RXAL = (uint8)DMA_ADDR;
+   88   1              DMA_ADC_CFG2 = 0x00;                                    // 每个通道ADC转换次数:1
+   89   1              DMA_ADC_CHSW0 = 0;                                              // 
+   90   1              DMA_ADC_CHSW1 = 0x1<<3;                                 // ADC通道使能寄存器 ADC3
+   91   1              DMA_ADC_CR = 0xc0;                                              // 使能ADC_DMA,ADC开始转换。
+   92   1              
+   93   1          // 初始化的时候先采集一次电压
+   94   1          battery_voltage_get();
+   95   1      }
+
+
+Module Information          Static   Overlayable
+------------------------------------------------
+  code size            =       191     ------
+  ecode size           =    ------     ------
+  data size            =    ------     ------
+  idata size           =    ------     ------
+  pdata size           =    ------     ------
+  xdata size           =         6     ------
+  xdata-const size     =    ------     ------
+  edata size           =         6     ------
+  bit size             =    ------     ------
+  ebit size            =    ------     ------
+  bitaddressable size  =    ------     ------
+  ebitaddressable size =    ------     ------
+  far data size        =    ------     ------
+  huge data size       =    ------     ------
+  const size           =    ------     ------
+  hconst size          =         8     ------
+End of Module Information.
+
+
+C251 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

@@ -1,0 +1,3740 @@
+L251 LINKER/LOCATER V4.66.93.0                                                          01/30/2026  01:31:50  PAGE 1
+
+
+L251 LINKER/LOCATER V4.66.93.0, INVOKED BY:
+D:\KEIL5\C251\BIN\L251.EXE .\Out_File\board.obj, .\Out_File\common.obj, .\Out_File\START251.obj, .\Out_File\zf_delay.obj
+>> , .\Out_File\zf_pwm.obj, .\Out_File\zf_uart.obj, .\Out_File\zf_gpio.obj, .\Out_File\isr.obj, .\Out_File\main.obj, .\O
+>> ut_File\comparator.obj, .\Out_File\pit_timer.obj, .\Out_File\battery.obj, .\Out_File\motor_control.obj, .\Out_File\si
+>> ne_control.obj, .\Out_File\pwm_out.obj, .\Out_File\signal_input.obj TO .\Out_File\SEEKFREE PRINT (.\Out_File\SEEKFREE
+>> .map) CASE DISABLEWARNING (16, 57) CLASSES (EDATA (0X0-0XFFF), HDATA (0X0-0XFFF))
+
+
+CPU MODE:     251 SOURCE MODE
+INTR FRAME:   2 BYTES SAVED ON INTERRUPT
+MEMORY MODEL: XSMALL WITH FLOATING POINT ARITHMETIC
+
+
+INPUT MODULES INCLUDED:
+  .\Out_File\board.obj (board)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\common.obj (common)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\START251.obj (?C_START)
+         COMMENT TYPE 0: A251 V4.69.13.0
+  .\Out_File\zf_delay.obj (zf_delay)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\zf_pwm.obj (zf_pwm)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\zf_uart.obj (zf_uart)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\zf_gpio.obj (zf_gpio)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\isr.obj (isr)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\main.obj (main)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\comparator.obj (comparator)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\pit_timer.obj (pit_timer)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\battery.obj (battery)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\motor_control.obj (motor_control)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\sine_control.obj (sine_control)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\pwm_out.obj (pwm_out)
+         COMMENT TYPE 0: C251 V5.60.0
+  .\Out_File\signal_input.obj (signal_input)
+         COMMENT TYPE 0: C251 V5.60.0
+  D:\KEIL5\C251\LIB\C2SFPXS.LIB (?C?FPMUL)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SFPXS.LIB (?C?FPDIV)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SFPXS.LIB (?C?FCAST)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SFPXS.LIB (?C?CASTF)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SFPXS.LIB (SPRINTF)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SFPXS.LIB (?C?FPGETOPN)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SFPXS.LIB (?C?PRNFMT)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SFPXS.LIB (?C?FPCONVERT)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SFPXS.LIB (?C?FTNPWR)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SXS.LIB (?C?INITEDATA)
+         COMMENT TYPE 0: A251 V4.69.6.0
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 2
+
+
+  D:\KEIL5\C251\LIB\C2SXS.LIB (?C?LMUL)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SXS.LIB (?C?LIMUL)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SXS.LIB (?C?ULDIV)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SXS.LIB (?C?SLDIV)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SXS.LIB (?C?BMOVENP)
+         COMMENT TYPE 0: A251 V4.69.6.0
+  D:\KEIL5\C251\LIB\C2SXS.LIB (?C?INITEDATA_END)
+         COMMENT TYPE 0: A251 V4.69.6.0
+
+
+ACTIVE MEMORY CLASSES OF MODULE:  .\Out_File\SEEKFREE (board)
+
+BASE        START       END         USED      MEMORY CLASS
+==========================================================
+000000H     000000H     000FFFH     000954H   EDATA
+000000H     000000H     000FFFH               HDATA
+FF0000H     FF0000H     FFFFFFH     002AE9H   CODE
+000000H     FF0000H     FFFFFFH     00038DH   HCONST
+010000H     010000H     01FFFFH     000006H   XDATA
+FF0000H     FF0000H     FFFFFFH     000004H   CONST
+000000H     000000H     00007FH     000008H   DATA
+
+
+MEMORY MAP OF MODULE:  .\Out_File\SEEKFREE (board)
+
+
+START     STOP      LENGTH    ALIGN  RELOC    MEMORY CLASS   SEGMENT NAME
+=========================================================================
+000000H   000007H   000008H   ---    AT..     DATA           "REG BANK 0"
+000008H   0000D4H   0000CDH   BYTE   UNIT     EDATA          ?ED?ZF_UART
+0000D5H   0000FFH   00002BH   BYTE   UNIT     EDATA          ?ED?MOTOR_CONTROL
+000100H   000127H   000028H   BYTE   UNIT     EDATA          _EDATA_GROUP_
+000128H   000132H   00000BH   BYTE   UNIT     EDATA          ?ED?SIGNAL_INPUT
+000133H   00013AH   000008H   BYTE   UNIT     EDATA          ?ED?PIT_TIMER
+00013BH   000140H   000006H   BYTE   UNIT     EDATA          ?ED?BATTERY
+000141H   000146H   000006H   BYTE   UNIT     EDATA          ?ED?SINE_CONTROL
+000147H   00014AH   000004H   BYTE   UNIT     EDATA          ?ED?BOARD
+00014BH   00014EH   000004H   BYTE   UNIT     EDATA          ?ED?ZF_DELAY
+00014FH   000152H   000004H   BYTE   UNIT     EDATA          ?ED?PWM_FREQ?ZF_PWM
+000153H   000156H   000004H   BYTE   UNIT     EDATA          ?ED?UART_PUTBUFF?ZF_UART
+000157H   000158H   000002H   BYTE   UNIT     EDATA          ?ED?UART_PUTSTR?ZF_UART
+000159H   00015AH   000002H   BYTE   UNIT     EDATA          ?ED?ISR
+00015BH   00015BH   000001H   BYTE   UNIT     EDATA          ?ED?PWM_OUT
+00015CH   00095BH   000800H   BYTE   UNIT     EDATA          ?STACK
+00095CH   0107FFH   00FEA4H   ---    ---      **GAP**
+010800H   010805H   000006H   BYTE   OFFS..   XDATA          ?XD?OF_800_?1?BATTERY
+010806H   FEFFFFH   FDF7FAH   ---    ---      **GAP**
+FF0000H   FF0002H   000003H   ---    OFFS..   CODE           ?CO?START251?4
+FF0003H   FF0005H   000003H   ---    OFFS..   CODE           ?PR?IV?0
+FF0006H   FF000AH   000005H   BYTE   INSEG    CODE           ?PR?COMPARATOR_RESULT_GET?COMPARATOR
+FF000BH   FF000DH   000003H   ---    OFFS..   CODE           ?PR?IV?1
+FF000EH   FF0011H   000004H   BYTE   INSEG    CODE           ?PR?COMPARATOR_FALLING?COMPARATOR
+FF0012H   FF0012H   000001H   BYTE   INSEG    CODE           ?PR?INT0_ISR?ISR
+FF0013H   FF0015H   000003H   ---    OFFS..   CODE           ?PR?IV?2
+FF0016H   FF0019H   000004H   BYTE   INSEG    CODE           ?PR?COMPARATOR_RISING?COMPARATOR
+FF001AH   FF001AH   000001H   BYTE   INSEG    CODE           ?PR?INT1_ISR?ISR
+FF001BH   FF001DH   000003H   ---    OFFS..   CODE           ?PR?IV?3
+FF001EH   FF0021H   000004H   BYTE   INSEG    CODE           ?PR?COMPARATOR_CLOSE_ISR?COMPARATOR
+FF0022H   FF0022H   000001H   ---    ---      **GAP**
+FF0023H   FF0025H   000003H   ---    OFFS..   CODE           ?PR?IV?4
+FF0026H   FF0040H   00001BH   BYTE   INSEG    CODE           ?PR?TIM4_RECONFIG?MOTOR_CONTROL
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 3
+
+
+FF0041H   FF0042H   000002H   BYTE   UNIT     HCONST         ?HC?MAIN
+FF0043H   FF0045H   000003H   ---    OFFS..   CODE           ?PR?IV?8
+FF0046H   FF0052H   00000DH   BYTE   INSEG    CODE           ?PR?COMPARATOR_SELECT_A?COMPARATOR
+FF0053H   FF0055H   000003H   ---    OFFS..   CODE           ?PR?IV?10
+FF0056H   FF0058H   000003H   BYTE   INSEG    CODE           ?PR?ENABLEGLOBALIRQ?BOARD
+FF0059H   FF005AH   000002H   ---    ---      **GAP**
+FF005BH   FF005DH   000003H   ---    OFFS..   CODE           ?PR?IV?11
+FF005EH   FF0060H   000003H   BYTE   INSEG    CODE           ?PR?DISABLEGLOBALIRQ?BOARD
+FF0061H   FF0062H   000002H   ---    ---      **GAP**
+FF0063H   FF0065H   000003H   ---    OFFS..   CODE           ?PR?IV?12
+FF0066H   FF0080H   00001BH   BYTE   INSEG    CODE           ?PR?MOTOR_NEXT_STEP?MOTOR_CONTROL
+FF0081H   FF0082H   000002H   ---    ---      **GAP**
+FF0083H   FF0085H   000003H   ---    OFFS..   CODE           ?PR?IV?16
+FF0086H   FF0089H   000004H   BYTE   UNIT     CONST          ?CO?PRINTF
+FF008AH   FF008AH   000001H   ---    ---      **GAP**
+FF008BH   FF008DH   000003H   ---    OFFS..   CODE           ?PR?IV?17
+FF008EH   FF0092H   000005H   ---    ---      **GAP**
+FF0093H   FF0095H   000003H   ---    OFFS..   CODE           ?PR?IV?18
+FF0096H   FF00A0H   00000BH   BYTE   INSEG    CODE           ?PR?MOTOR_STOP?MOTOR_CONTROL
+FF00A1H   FF00A2H   000002H   ---    ---      **GAP**
+FF00A3H   FF00A5H   000003H   ---    OFFS..   CODE           ?PR?IV?20
+FF00A6H   FF00AAH   000005H   ---    ---      **GAP**
+FF00ABH   FF00ADH   000003H   ---    OFFS..   CODE           ?PR?IV?21
+FF00AEH   FF00DAH   00002DH   BYTE   INSEG    CODE           ?PR?UART_PUTBUFF?ZF_UART
+FF00DBH   FF00DDH   000003H   ---    OFFS..   CODE           ?PR?IV?27
+FF00DEH   FF095BH   00087EH   BYTE   UNIT     CODE           ?C?LIB_CODE
+FF095CH   FF0D52H   0003F7H   BYTE   INSEG    CODE           ?PR?GPIO_MODE?ZF_GPIO
+FF0D53H   FF1097H   000345H   BYTE   INSEG    CODE           ?PR?PIT_MOTOR_CONTROL?PIT_TIMER
+FF1098H   FF137BH   0002E4H   BYTE   INSEG    CODE           ?PR?PWM_INIT?ZF_PWM
+FF137CH   FF161CH   0002A1H   BYTE   INSEG    CODE           ?PR?PWM_SET_GPIO?ZF_PWM
+FF161DH   FF17DBH   0001BFH   BYTE   INSEG    CODE           ?PR?UART_INIT?ZF_UART
+FF17DCH   FF191DH   000142H   BYTE   INSEG    CODE           ?PR?TM0_ISR?MOTOR_CONTROL
+FF191EH   FF1A5BH   00013EH   BYTE   INSEG    CODE           ?PR?PWMB_ISR?SIGNAL_INPUT
+FF1A5CH   FF1B97H   00013CH   BYTE   INSEG    CODE           ?PR?PWM_OUT_INIT?PWM_OUT
+FF1B98H   FF1CCEH   000137H   BYTE   INSEG    CODE           ?PR?SINE_START?SINE_CONTROL
+FF1CCFH   FF1DF0H   000122H   BYTE   INSEG    CODE           ?PR?SET_CLK?BOARD
+FF1DF1H   FF1F11H   000121H   BYTE   INSEG    CODE           ?PR?PWM_FREQ?ZF_PWM
+FF1F12H   FF1FE0H   0000CFH   BYTE   INSEG    CODE           ?PR?MOTOR_POWER_ON_BEEP?MOTOR_CONTROL
+FF1FE1H   FF2098H   0000B8H   BYTE   INSEG    CODE           ?PR?PWM_DUTY?ZF_PWM
+FF2099H   FF2149H   0000B1H   BYTE   INSEG    CODE           ?PR?LED_CONTROL?PIT_TIMER
+FF214AH   FF21DDH   000094H   BYTE   INSEG    CODE           ?PR?MOTOR_INIT?MOTOR_CONTROL
+FF21DEH   FF226EH   000091H   BYTE   INSEG    CODE           ?PR?BOARD_INIT?BOARD
+FF226FH   FF22EAH   00007CH   BYTE   INSEG    CODE           ?PR?COMPARATOR_ISR?MOTOR_CONTROL
+FF22EBH   FF2362H   000078H   BYTE   INSEG    CODE           ?PR?PWM_INPUT_INIT?SIGNAL_INPUT
+FF2363H   FF23D0H   00006EH   BYTE   INSEG    CODE           ?PR?GPIO_PULL_SET?ZF_GPIO
+FF23D1H   FF2438H   000068H   BYTE   INSEG    CODE           ?PR?TM1_ISR?PIT_TIMER
+FF2439H   FF249FH   000067H   BYTE   INSEG    CODE           ?PR?PIT_TIMER_INIT?PIT_TIMER
+FF24A0H   FF2502H   000063H   BYTE   INSEG    CODE           ?PR?BATTERY_INIT?BATTERY
+FF2503H   FF255EH   00005CH   BYTE   INSEG    CODE           ?PR?BATTERY_VOLTAGE_GET?BATTERY
+FF255FH   FF25B2H   000054H   BYTE   INSEG    CODE           ?PR?UART_PUTCHAR?ZF_UART
+FF25B3H   FF2600H   00004EH   BYTE   INSEG    CODE           ?PR?PWM_B_AN_OUTPUT?PWM_OUT
+FF2601H   FF264EH   00004EH   BYTE   INSEG    CODE           ?PR?PWM_A_BN_OUTPUT?PWM_OUT
+FF264FH   FF269CH   00004EH   BYTE   INSEG    CODE           ?PR?PWM_C_AN_OUTPUT?PWM_OUT
+FF269DH   FF26EAH   00004EH   BYTE   INSEG    CODE           ?PR?PWM_A_CN_OUTPUT?PWM_OUT
+FF26EBH   FF2738H   00004EH   BYTE   INSEG    CODE           ?PR?PWM_C_BN_OUTPUT?PWM_OUT
+FF2739H   FF2786H   00004EH   BYTE   INSEG    CODE           ?PR?PWM_B_CN_OUTPUT?PWM_OUT
+FF2787H   FF27A7H   000021H   BYTE   UNIT     CODE           ?C_C51STARTUP
+FF27A8H   FF27D0H   000029H   BYTE   UNIT     CODE           ?C_C51STARTUP?2
+FF27D1H   FF27D3H   000003H   BYTE   UNIT     CODE           ?C_C51STARTUP?3
+FF27D4H   FF2816H   000043H   BYTE   INSEG    CODE           ?PR?UART1_ISR?ISR
+FF2817H   FF2858H   000042H   BYTE   INSEG    CODE           ?PR?MOTOR_COMMUTATION?MOTOR_CONTROL
+FF2859H   FF2895H   00003DH   BYTE   INSEG    CODE           ?PR?_M?MAIN
+FF2896H   FF28CEH   000039H   BYTE   INSEG    CODE           ?PR?DELAY_INIT?ZF_DELAY
+FF28CFH   FF2904H   000036H   BYTE   INSEG    CODE           ?PR?SINE_INIT?SINE_CONTROL
+FF2905H   FF2939H   000035H   BYTE   INSEG    CODE           ?PR?PWM_OUT_DUTY_UPDATE?PWM_OUT
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 4
+
+
+FF293AH   FF296CH   000033H   BYTE   INSEG    CODE           ?PR?COMPARATOR_INIT?COMPARATOR
+FF296DH   FF2993H   000027H   BYTE   INSEG    CODE           ?PR?TM4_ISR?MOTOR_CONTROL
+FF2994H   FF29B7H   000024H   BYTE   INSEG    CODE           ?PR?MAIN?MAIN
+FF29B8H   FF29D5H   00001EH   BYTE   INSEG    CODE           ?PR?UART_PUTSTR?ZF_UART
+FF29D6H   FF29F3H   00001EH   BYTE   INSEG    CODE           ?PR?UART2_ISR?ISR
+FF29F4H   FF2A11H   00001EH   BYTE   INSEG    CODE           ?PR?UART3_ISR?ISR
+FF2A12H   FF2A2FH   00001EH   BYTE   INSEG    CODE           ?PR?UART4_ISR?ISR
+FF2A30H   FF2A48H   000019H   BYTE   INSEG    CODE           ?PR?DELAY_US?ZF_DELAY
+FF2A49H   FF2A61H   000019H   BYTE   INSEG    CODE           ?PR?PWM_CLOSE_OUTPUT?PWM_OUT
+FF2A62H   FF2A78H   000017H   BYTE   INSEG    CODE           ?PR?DELAY_MS?ZF_DELAY
+FF2A79H   FF2A8DH   000015H   BYTE   INSEG    CODE           ?PR?COMPARATOR_OPEN_ISR?COMPARATOR
+FF2A8EH   FF2AA0H   000013H   BYTE   INSEG    CODE           ?PR?PWM_BRAKE?PWM_OUT
+FF2AA1H   FF2AAEH   00000EH   BYTE   INSEG    CODE           ?PR?PUTCHAR?BOARD
+FF2AAFH   FF2ABCH   00000EH   BYTE   INSEG    CODE           ?PR?COMPARATOR_SELECT_B?COMPARATOR
+FF2ABDH   FF2ACAH   00000EH   BYTE   INSEG    CODE           ?PR?COMPARATOR_SELECT_C?COMPARATOR
+FF2ACBH   FF2AD8H   00000EH   BYTE   INSEG    CODE           ?PR?LED_INIT?PIT_TIMER
+FF2AD9H   FF2AE2H   00000AH   BYTE   INSEG    CODE           ?PR?DELAY_500NS?PWM_OUT
+FF2AE3H   FF2AEAH   000008H   BYTE   INSEG    CODE           ?PR?INT2_ISR?ISR
+FF2AEBH   FF2AF2H   000008H   BYTE   INSEG    CODE           ?PR?INT3_ISR?ISR
+FF2AF3H   FF2AFAH   000008H   BYTE   INSEG    CODE           ?PR?INT4_ISR?ISR
+FF2AFBH   FF2B02H   000008H   BYTE   INSEG    CODE           ?PR?TM2_ISR?ISR
+FF2B03H   FF2DD2H   0002D0H   BYTE   UNIT     HCONST         ?HC?SINE_CONTROL
+FF2DD3H   FF2E2AH   000058H   BYTE   UNIT     HCONST         ?HC?ZF_PWM
+FF2E2BH   FF2E81H   000057H   BYTE   UNIT     HCONST         ?C_INITEDATA
+FF2E82H   FF2E8DH   00000CH   BYTE   UNIT     HCONST         ?HC?MOTOR_CONTROL
+
+
+
+OVERLAY MAP OF MODULE:   .\Out_File\SEEKFREE (board)
+
+
+FUNCTION/MODULE                        EDATA_GROUP
+--> CALLED FUNCTION/MODULE             START  STOP
+==================================================
+?C_C51STARTUP                          ----- -----
+
+*** NEW ROOT *************************
+
+?C_C51STARTUP?3                        ----- -----
+  +--> main/main
+
+main/main                              ----- -----
+  +--> _m/main
+  +--> SPRINTF/SPRINTF
+
+_m/main                                ----- -----
+  +--> DisableGlobalIRQ/board
+  +--> board_init/board
+  +--> battery_init/battery
+  +--> led_init/pit_timer
+  +--> pwm_input_init/signal_input
+  +--> comparator_init/comparator
+  +--> motor_init/motor_control
+  +--> pwm_out_init/pwm_out
+  +--> pit_timer_init/pit_timer
+  +--> EnableGlobalIRQ/board
+
+DisableGlobalIRQ/board                 ----- -----
+
+board_init/board                       ----- -----
+  +--> set_clk/board
+  +--> delay_init/zf_delay
+  +--> uart_init/zf_uart
+
+set_clk/board                          ----- -----
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 5
+
+
+
+delay_init/zf_delay                    ----- -----
+  +--> ?C?SLDIV/?C?SLDIV
+
+?C?SLDIV/?C?SLDIV                      ----- -----
+  +--> ?C?ULIDIV/?C?ULDIV
+
+?C?ULIDIV/?C?ULDIV                     ----- -----
+
+uart_init/zf_uart                      0100H 0105H
+  +--> ?C?ULIDIV/?C?ULDIV
+
+battery_init/battery                   ----- -----
+  +--> gpio_mode/zf_gpio
+  +--> battery_voltage_get/battery
+
+gpio_mode/zf_gpio                      ----- -----
+
+battery_voltage_get/battery            ----- -----
+  +--> ?C?ULIDIV/?C?ULDIV
+
+led_init/pit_timer                     ----- -----
+  +--> gpio_mode/zf_gpio
+
+pwm_input_init/signal_input            ----- -----
+  +--> ?C?SLDIV/?C?SLDIV
+
+comparator_init/comparator             ----- -----
+  +--> gpio_mode/zf_gpio
+
+motor_init/motor_control               ----- -----
+  +--> ?C?SLDIV/?C?SLDIV
+  +--> motor_power_on_beep/motor_control
+
+motor_power_on_beep/motor_control      0100H 010BH
+  +--> pwm_init/zf_pwm
+  +--> delay_ms/zf_delay
+
+pwm_init/zf_pwm                        010CH 0113H
+  +--> pwm_set_gpio/zf_pwm
+  +--> ?C?ULIDIV/?C?ULDIV
+
+pwm_set_gpio/zf_pwm                    ----- -----
+  +--> gpio_mode/zf_gpio
+
+delay_ms/zf_delay                      ----- -----
+
+pwm_out_init/pwm_out                   ----- -----
+  +--> gpio_mode/zf_gpio
+
+pit_timer_init/pit_timer               ----- -----
+  +--> ?C?SLDIV/?C?SLDIV
+
+EnableGlobalIRQ/board                  ----- -----
+
+SPRINTF/SPRINTF                        0100H 0127H
+  +--> OUT/SPRINTF
+
+OUT/SPRINTF                            ----- -----
+  +--> PUTCH/SPRINTF
+
+PUTCH/SPRINTF                          ----- -----
+
+*** NEW ROOT *************************
+
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 6
+
+
+UART1_Isr/isr                          ----- -----
+
+*** NEW ROOT *************************
+
+UART2_Isr/isr                          ----- -----
+
+*** NEW ROOT *************************
+
+UART3_Isr/isr                          ----- -----
+
+*** NEW ROOT *************************
+
+UART4_Isr/isr                          ----- -----
+
+*** NEW ROOT *************************
+
+INT0_Isr/isr                           ----- -----
+
+*** NEW ROOT *************************
+
+INT1_Isr/isr                           ----- -----
+
+*** NEW ROOT *************************
+
+INT2_Isr/isr                           ----- -----
+
+*** NEW ROOT *************************
+
+INT3_Isr/isr                           ----- -----
+
+*** NEW ROOT *************************
+
+INT4_Isr/isr                           ----- -----
+
+*** NEW ROOT *************************
+
+TM2_Isr/isr                            ----- -----
+
+*** NEW ROOT *************************
+
+TM1_Isr/pit_timer                      ----- -----
+  +--> battery_voltage_get/battery
+  +--> led_control/pit_timer
+  +--> pit_motor_control/pit_timer
+
+led_control/pit_timer                  ----- -----
+  +--> ?C?ULIDIV/?C?ULDIV
+
+pit_motor_control/pit_timer            ----- -----
+  +--> comparator_close_isr/comparator
+  +--> sine_init/sine_control
+  +--> sine_start/sine_control
+  +--> motor_next_step/motor_control
+  +--> motor_commutation/motor_control
+  +--> ?C?ULIDIV/?C?ULDIV
+  +--> comparator_open_isr/comparator
+  +--> pwm_out_duty_update/pwm_out
+  +--> motor_stop/motor_control
+
+comparator_close_isr/comparator        ----- -----
+
+sine_init/sine_control                 ----- -----
+
+sine_start/sine_control                ----- -----
+
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 7
+
+
+motor_next_step/motor_control          ----- -----
+
+motor_commutation/motor_control        ----- -----
+  +--> pwm_a_bn_output/pwm_out
+  +--> pwm_a_cn_output/pwm_out
+  +--> pwm_b_cn_output/pwm_out
+  +--> pwm_b_an_output/pwm_out
+  +--> pwm_c_an_output/pwm_out
+  +--> pwm_c_bn_output/pwm_out
+
+pwm_a_bn_output/pwm_out                ----- -----
+  +--> pwm_close_output/pwm_out
+  +--> comparator_select_c/comparator
+
+pwm_close_output/pwm_out               ----- -----
+
+comparator_select_c/comparator         ----- -----
+
+pwm_a_cn_output/pwm_out                ----- -----
+  +--> pwm_close_output/pwm_out
+  +--> comparator_select_b/comparator
+
+comparator_select_b/comparator         ----- -----
+
+pwm_b_cn_output/pwm_out                ----- -----
+  +--> pwm_close_output/pwm_out
+  +--> comparator_select_a/comparator
+
+comparator_select_a/comparator         ----- -----
+
+pwm_b_an_output/pwm_out                ----- -----
+  +--> pwm_close_output/pwm_out
+  +--> comparator_select_c/comparator
+
+pwm_c_an_output/pwm_out                ----- -----
+  +--> pwm_close_output/pwm_out
+  +--> comparator_select_b/comparator
+
+pwm_c_bn_output/pwm_out                ----- -----
+  +--> pwm_close_output/pwm_out
+  +--> comparator_select_a/comparator
+
+comparator_open_isr/comparator         ----- -----
+  +--> comparator_rising/comparator
+  +--> comparator_falling/comparator
+
+comparator_rising/comparator           ----- -----
+
+comparator_falling/comparator          ----- -----
+
+pwm_out_duty_update/pwm_out            ----- -----
+
+motor_stop/motor_control               ----- -----
+  +--> pwm_out_duty_update/pwm_out
+  +--> pwm_close_output/pwm_out
+  +--> comparator_close_isr/comparator
+
+*** NEW ROOT *************************
+
+TM0_Isr/motor_control                  ----- -----
+  +--> motor_next_step/motor_control
+  +--> motor_commutation/motor_control
+  +--> ?C?ULIDIV/?C?ULDIV
+  +--> motor_stop/motor_control
+  +--> comparator_open_isr/comparator
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 8
+
+
+
+*** NEW ROOT *************************
+
+TM4_Isr/motor_control                  ----- -----
+
+*** NEW ROOT *************************
+
+comparator_isr/motor_control           ----- -----
+  +--> ?C?ULIDIV/?C?ULDIV
+  +--> comparator_close_isr/comparator
+
+*** NEW ROOT *************************
+
+pwmb_isr/signal_input                  ----- -----
+  +--> ?C?SLDIV/?C?SLDIV
+  +--> ?C?ULIDIV/?C?ULDIV
+
+*** NEW ROOT *************************
+
+?C_C51STARTUP?2                        ----- -----
+
+
+
+PUBLIC SYMBOLS OF MODULE:  .\Out_File\SEEKFREE (board)
+
+
+      VALUE       CLASS    TYPE      PUBLIC SYMBOL NAME
+      =================================================
+      00FF0939H   CODE     ---       ?C?BMOVENP
+      00FF0937H   CODE     ---       ?C?BMOVENP8
+      00FF023CH   CODE     NEAR LAB  ?C?CASTF
+      000000FFH   NUMBER   ---       ?C?CODESEG
+      00FF0209H   CODE     NEAR LAB  ?C?FCASTC
+      00FF0204H   CODE     NEAR LAB  ?C?FCASTI
+      00FF01FFH   CODE     NEAR LAB  ?C?FCASTL
+      00FF0734H   CODE     ---       ?C?FPCONVERT
+      00FF017EH   CODE     ---       ?C?FPDIV
+      00FF0299H   CODE     ---       ?C?FPGETOPN2
+      00FF00DEH   CODE     ---       ?C?FPMUL
+      00FF02D6H   CODE     ---       ?C?FPNANRESULT
+      00FF02DEH   CODE     ---       ?C?FPOVERFLOW
+      00FF02B2H   CODE     ---       ?C?FPRESULT
+      00FF02C8H   CODE     ---       ?C?FPRESULT2
+      00FF07ECH   CODE     ---       ?C?FPROUND
+      00FF02DBH   CODE     ---       ?C?FPUNDERFLOW
+      00FF085FH   CODE     ---       ?C?FTNPWR
+      00FF27A8H   CODE     ---       ?C?INITEDATA
+      00FF2E80H   HCONST   WORD      ?C?INITEDATA_END
+      00FF08A7H   CODE     ---       ?C?LIMUL
+      00FF0896H   CODE     ---       ?C?LMUL
+      00FF0317H   CODE     ---       ?C?PRNFMT
+      00FF0903H   CODE     NEAR LAB  ?C?SLDIV
+      00FF0000H   CODE     ---       ?C?STARTUP
+      00FF08B2H   CODE     NEAR LAB  ?C?ULDIV
+      00FF08B0H   CODE     NEAR LAB  ?C?ULIDIV
+      00000001H   NUMBER   ---       ?C?XDATASEG
+      00FF0000H   CODE     ---       ?C_STARTUP
+      00000149H   EDATA    BYTE      ?pwm_freq?BYTE
+      0000010AH   EDATA    BYTE      ?pwm_init?BYTE
+      00000128H   EDATA    ---       ?sprintf?BYTE
+      000000FAH   EDATA    BYTE      ?uart_init?BYTE
+      00FF2859H   CODE     ---       _m
+*SFR* 000000D0H.6 DATA     BIT       AC
+*SFR* 000000E0H   DATA     BYTE      ACC
+*SFR* 000000BCH   DATA     BYTE      ADC_CONTR
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 9
+
+
+*SFR* 000000DEH   DATA     BYTE      ADCCFG
+*SFR* 000000EFH   DATA     BYTE      AUXINTIF
+*SFR* 0000008EH   DATA     BYTE      AUXR
+*SFR* 00000097H   DATA     BYTE      AUXR2
+*SFR* 000000F0H   DATA     BYTE      B
+      00FF24A0H   CODE     ---       battery_init
+      0000013BH   EDATA    WORD      battery_voltage
+      00FF2503H   CODE     ---       battery_voltage_get
+      00FF21DEH   CODE     ---       board_init
+      000000D0H   EDATA    ---       busy
+*SFR* 000000C8H.1 DATA     BIT       C_T2
+*SFR* 000000F1H   DATA     BYTE      CANICR
+*SFR* 000000FAH   DATA     BYTE      CCAP0H
+*SFR* 000000EAH   DATA     BYTE      CCAP0L
+*SFR* 000000FBH   DATA     BYTE      CCAP1H
+*SFR* 000000EBH   DATA     BYTE      CCAP1L
+*SFR* 000000FCH   DATA     BYTE      CCAP2H
+*SFR* 000000ECH   DATA     BYTE      CCAP2L
+*SFR* 000000FDH   DATA     BYTE      CCAP3H
+*SFR* 000000EDH   DATA     BYTE      CCAP3L
+*SFR* 000000FEH   DATA     BYTE      CCAP4H
+*SFR* 000000EEH   DATA     BYTE      CCAP4L
+*SFR* 000000DAH   DATA     BYTE      CCAPM0
+*SFR* 000000DBH   DATA     BYTE      CCAPM1
+*SFR* 000000DCH   DATA     BYTE      CCAPM2
+*SFR* 000000DDH   DATA     BYTE      CCAPM3
+*SFR* 000000DEH   DATA     BYTE      CCAPM4
+*SFR* 000000D8H.0 DATA     BIT       CCF0
+*SFR* 000000D8H.1 DATA     BIT       CCF1
+*SFR* 000000D8H.2 DATA     BIT       CCF2
+*SFR* 000000D8H.3 DATA     BIT       CCF3
+*SFR* 000000D8H.4 DATA     BIT       CCF4
+*SFR* 000000D8H   DATA     BYTE      CCON
+*SFR* 00000090H.3 DATA     BIT       CEX0
+*SFR* 00000090H.4 DATA     BIT       CEX1
+*SFR* 00000090H.5 DATA     BIT       CEX2
+*SFR* 00000090H.6 DATA     BIT       CEX3
+*SFR* 00000090H.7 DATA     BIT       CEX4
+*SFR* 000000D8H.7 DATA     BIT       CF
+*SFR* 000000F9H   DATA     BYTE      CH
+*SFR* 000000EAH   DATA     BYTE      CKCON
+*SFR* 000000E9H   DATA     BYTE      CL
+*SFR* 000000D9H   DATA     BYTE      CMOD
+*SFR* 000000E6H   DATA     BYTE      CMPCR1
+*SFR* 000000E7H   DATA     BYTE      CMPCR2
+      00FF001EH   CODE     ---       comparator_close_isr
+      00FF000EH   CODE     ---       comparator_falling
+      00FF293AH   CODE     ---       comparator_init
+      00FF226FH   CODE     ---       comparator_isr
+      00FF2A79H   CODE     ---       comparator_open_isr
+      00FF0006H   CODE     ---       comparator_result_get
+      00FF0016H   CODE     ---       comparator_rising
+      00FF0046H   CODE     ---       comparator_select_a
+      00FF2AAFH   CODE     ---       comparator_select_b
+      00FF2ABDH   CODE     ---       comparator_select_c
+*SFR* 000000C8H.0 DATA     BIT       CP_RL2
+*SFR* 000000D8H.6 DATA     BIT       CR
+*SFR* 000000D0H.7 DATA     BIT       CY
+      00FF2AD9H   CODE     ---       delay_500ns
+      00FF2896H   CODE     ---       delay_init
+      00FF2A62H   CODE     ---       delay_ms
+      00FF2A30H   CODE     ---       delay_us
+      00FF005EH   CODE     ---       DisableGlobalIRQ
+      00000159H   EDATA    BYTE      download_flag
+*SFR* 00000083H   DATA     BYTE      DPH
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 10
+
+
+*SFR* 00000082H   DATA     BYTE      DPL
+*SFR* 00000084H   DATA     BYTE      DPXL
+*SFR* 000000A8H.7 DATA     BIT       EA
+*SFR* 000000BAH.7 DATA     BIT       EAXFR
+*SFR* 000000A8H.6 DATA     BIT       EC
+*SFR* 00000090H.2 DATA     BIT       ECI
+      00FF0056H   CODE     ---       EnableGlobalIRQ
+*SFR* 000000A8H.4 DATA     BIT       ES
+*SFR* 000000A8H.1 DATA     BIT       ET0
+*SFR* 000000A8H.3 DATA     BIT       ET1
+*SFR* 000000A8H.5 DATA     BIT       ET2
+*SFR* 000000A8H.0 DATA     BIT       EX0
+*SFR* 000000A8H.2 DATA     BIT       EX1
+*SFR* 000000C8H.3 DATA     BIT       EXEN2
+*SFR* 000000C8H.6 DATA     BIT       EXF2
+*SFR* 000000D0H.5 DATA     BIT       F0
+*SFR* 00000098H.7 DATA     BIT       FE
+      0000015BH   EDATA    BYTE      g_use_complementary
+      00FF095CH   CODE     ---       gpio_mode
+      00FF2363H   CODE     ---       gpio_pull_set
+*SFR* 000000C7H   DATA     BYTE      IAP_CONTR
+*SFR* 000000A8H   DATA     BYTE      IE
+*SFR* 000000A8H   DATA     BYTE      IE0
+*SFR* 00000088H.1 DATA     BIT       IE0_
+*SFR* 000000B1H   DATA     BYTE      IE1
+*SFR* 00000088H.3 DATA     BIT       IE1_
+*SFR* 000000AFH   DATA     BYTE      IE2
+*SFR* 000000B0H.2 DATA     BIT       INT0
+      00FF0012H   CODE     ---       INT0_Isr
+*SFR* 000000B0H.3 DATA     BIT       INT1
+      00FF001AH   CODE     ---       INT1_Isr
+      00FF2AE3H   CODE     ---       INT2_Isr
+      00FF2AEBH   CODE     ---       INT3_Isr
+      00FF2AF3H   CODE     ---       INT4_Isr
+*SFR* 0000008FH   DATA     BYTE      INTCLKO
+*SFR* 000000B8H   DATA     BYTE      IP
+*SFR* 000000B5H   DATA     BYTE      IP2
+*SFR* 000000B6H   DATA     BYTE      IP2H
+*SFR* 000000DFH   DATA     BYTE      IP3
+*SFR* 000000EEH   DATA     BYTE      IP3H
+*SFR* 000000B7H   DATA     BYTE      IPH
+*SFR* 000000B7H   DATA     BYTE      IPH0
+*SFR* 000000B8H   DATA     BYTE      IPL0
+*SFR* 0000009DH   DATA     BYTE      IRCBAND
+*SFR* 0000009FH   DATA     BYTE      IRTRIM
+*SFR* 00000088H.0 DATA     BIT       IT0
+*SFR* 00000088H.2 DATA     BIT       IT1
+      00FF2099H   CODE     ---       led_control
+      00FF2ACBH   CODE     ---       led_init
+*SFR* 000000F9H   DATA     BYTE      LINICR
+      00FF2994H   CODE     ---       MAIN
+      000000D5H   EDATA    ---       motor
+      00000141H   EDATA    INT       motor_a_position
+      00000143H   EDATA    INT       motor_b_position
+      00000145H   EDATA    INT       motor_c_position
+      00FF2817H   CODE     ---       motor_commutation
+      00FF214AH   CODE     ---       motor_init
+      00FF0066H   CODE     ---       motor_next_step
+      00FF1F12H   CODE     ---       motor_power_on_beep
+      00FF0096H   CODE     ---       motor_stop
+*SFR* 000000D0H.2 DATA     BIT       OV
+*SFR* 000000D0H.0 DATA     BIT       P
+*SFR* 00000080H   DATA     BYTE      P0
+*SFR* 00000094H   DATA     BYTE      P0M0
+*SFR* 00000093H   DATA     BYTE      P0M1
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 11
+
+
+*SFR* 00000090H   DATA     BYTE      P1
+*SFR* 00000092H   DATA     BYTE      P1M0
+*SFR* 00000091H   DATA     BYTE      P1M1
+*SFR* 000000A0H   DATA     BYTE      P2
+*SFR* 000000A0H.0 DATA     BIT       P20
+*SFR* 000000A0H.1 DATA     BIT       P21
+*SFR* 000000A0H.2 DATA     BIT       P22
+*SFR* 000000A0H.3 DATA     BIT       P23
+*SFR* 000000A0H.4 DATA     BIT       P24
+*SFR* 000000A0H.5 DATA     BIT       P25
+*SFR* 00000096H   DATA     BYTE      P2M0
+*SFR* 00000095H   DATA     BYTE      P2M1
+*SFR* 000000B0H   DATA     BYTE      P3
+*SFR* 000000B2H   DATA     BYTE      P3M0
+*SFR* 000000B1H   DATA     BYTE      P3M1
+*SFR* 000000C0H   DATA     BYTE      P4
+*SFR* 000000C0H.4 DATA     BIT       P44
+*SFR* 000000B4H   DATA     BYTE      P4M0
+*SFR* 000000B3H   DATA     BYTE      P4M1
+*SFR* 000000C8H   DATA     BYTE      P5
+*SFR* 000000CAH   DATA     BYTE      P5M0
+*SFR* 000000C9H   DATA     BYTE      P5M1
+*SFR* 000000E8H   DATA     BYTE      P6
+*SFR* 000000CCH   DATA     BYTE      P6M0
+*SFR* 000000CBH   DATA     BYTE      P6M1
+*SFR* 000000F8H   DATA     BYTE      P7
+*SFR* 000000E2H   DATA     BYTE      P7M0
+*SFR* 000000E1H   DATA     BYTE      P7M1
+*SFR* 000000A2H   DATA     BYTE      P_SW1
+*SFR* 000000BAH   DATA     BYTE      P_SW2
+*SFR* 000000BBH   DATA     BYTE      P_SW3
+*SFR* 00000087H   DATA     BYTE      PCON
+      00000133H   EDATA    DWORD     pit_count
+      00FF0D53H   CODE     ---       pit_motor_control
+      00FF2439H   CODE     ---       pit_timer_init
+*SFR* 000000B8H.6 DATA     BIT       PPC
+*SFR* 000000B8H.4 DATA     BIT       PS
+*SFR* 000000D0H   DATA     BYTE      PSW
+*SFR* 000000D1H   DATA     BYTE      PSW1
+*SFR* 000000B8H.1 DATA     BIT       PT0
+*SFR* 000000B8H.3 DATA     BIT       PT1
+*SFR* 000000B8H.5 DATA     BIT       PT2
+      00FF2AA1H   CODE     ---       putchar
+      00FF2601H   CODE     ---       pwm_a_bn_output
+      00FF269DH   CODE     ---       pwm_a_cn_output
+      00FF2DF3H   HCONST   ---       PWM_ARR_ADDR
+      00FF25B3H   CODE     ---       pwm_b_an_output
+      00FF2739H   CODE     ---       pwm_b_cn_output
+      00FF2A8EH   CODE     ---       pwm_brake
+      00FF264FH   CODE     ---       pwm_c_an_output
+      00FF26EBH   CODE     ---       pwm_c_bn_output
+      00FF2DFBH   HCONST   ---       PWM_CCER_ADDR
+      00FF2E0BH   HCONST   ---       PWM_CCMR_ADDR
+      00FF2DD3H   HCONST   ---       PWM_CCR_ADDR
+      00FF2A49H   CODE     ---       pwm_close_output
+      00FF1FE1H   CODE     ---       pwm_duty
+      00FF1DF1H   CODE     ---       pwm_freq
+      00FF1098H   CODE     ---       pwm_init
+      00FF22EBH   CODE     ---       pwm_input_init
+      00000132H   EDATA    BYTE      pwm_input_timeout_count
+      00FF2905H   CODE     ---       pwm_out_duty_update
+      00FF1A5CH   CODE     ---       pwm_out_init
+      00FF137CH   CODE     ---       pwm_set_gpio
+      00FF191EH   CODE     ---       pwmb_isr
+      00000128H   EDATA    ---       pwmin
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 12
+
+
+*SFR* 000000B8H.0 DATA     BIT       PX0
+*SFR* 000000B8H.2 DATA     BIT       PX1
+*SFR* 00000098H.2 DATA     BIT       RB8
+*SFR* 000000CBH   DATA     BYTE      RCAP2H
+*SFR* 000000CAH   DATA     BYTE      RCAP2L
+*SFR* 000000C8H.5 DATA     BIT       RCLK
+*SFR* 000000B0H.7 DATA     BIT       RD
+*SFR* 00000098H.4 DATA     BIT       REN
+*SFR* 00000098H.0 DATA     BIT       RI
+*SFR* 000000D0H.3 DATA     BIT       RS0
+*SFR* 000000D0H.4 DATA     BIT       RS1
+*SFR* 000000FFH   DATA     BYTE      RSTCFG
+*SFR* 000000B0H.0 DATA     BIT       RXD
+*SFR* 0000009BH   DATA     BYTE      S2BUF
+*SFR* 0000009AH   DATA     BYTE      S2CON
+*SFR* 000000ADH   DATA     BYTE      S3BUF
+*SFR* 000000ACH   DATA     BYTE      S3CON
+*SFR* 000000FEH   DATA     BYTE      S4BUF
+*SFR* 000000FDH   DATA     BYTE      S4CON
+*SFR* 000000A9H   DATA     BYTE      SADDR
+*SFR* 000000B9H   DATA     BYTE      SADEN
+*SFR* 00000099H   DATA     BYTE      SBUF
+*SFR* 00000098H   DATA     BYTE      SCON
+      00FF1CCFH   CODE     ---       set_clk
+      00FF28CFH   CODE     ---       sine_init
+      00FF2B03H   HCONST   ---       sine_pwm_arr
+      00FF1B98H   CODE     ---       sine_start
+*SFR* 00000098H.7 DATA     BIT       SM0
+*SFR* 00000098H.6 DATA     BIT       SM1
+*SFR* 00000098H.5 DATA     BIT       SM2
+*SFR* 00000081H   DATA     BYTE      SP
+*SFR* 000000CEH   DATA     BYTE      SPCTL
+*SFR* 000000BEH   DATA     BYTE      SPH
+      00FF0279H   CODE     NEAR LAB  sprintf
+*SFR* 000000CDH   DATA     BYTE      SPSTAT
+      00000147H   EDATA    LONG      sys_clk
+*SFR* 000000B0H.4 DATA     BIT       T0
+*SFR* 000000B0H.5 DATA     BIT       T1
+*SFR* 00000090H.0 DATA     BIT       T2
+*SFR* 000000C8H   DATA     BYTE      T2CON
+*SFR* 00000090H.1 DATA     BIT       T2EX
+*SFR* 000000D6H   DATA     BYTE      T2H
+*SFR* 000000D7H   DATA     BYTE      T2L
+*SFR* 000000C9H   DATA     BYTE      T2MOD
+*SFR* 000000D4H   DATA     BYTE      T3H
+*SFR* 000000D5H   DATA     BYTE      T3L
+*SFR* 000000D2H   DATA     BYTE      T4H
+*SFR* 000000D3H   DATA     BYTE      T4L
+*SFR* 000000DDH   DATA     BYTE      T4T3M
+*SFR* 00000098H.3 DATA     BIT       TB8
+*SFR* 000000C8H.4 DATA     BIT       TCLK
+*SFR* 00000088H   DATA     BYTE      TCON
+*SFR* 00000088H.5 DATA     BIT       TF0
+*SFR* 00000088H.7 DATA     BIT       TF1
+*SFR* 000000C8H.7 DATA     BIT       TF2
+*SFR* 0000008CH   DATA     BYTE      TH0
+*SFR* 0000008DH   DATA     BYTE      TH1
+*SFR* 000000CDH   DATA     BYTE      TH2
+*SFR* 00000098H.1 DATA     BIT       TI
+      00FF0026H   CODE     ---       tim4_reconfig
+*SFR* 0000008AH   DATA     BYTE      TL0
+*SFR* 0000008BH   DATA     BYTE      TL1
+*SFR* 000000CCH   DATA     BYTE      TL2
+      00FF17DCH   CODE     ---       TM0_Isr
+      00FF23D1H   CODE     ---       TM1_Isr
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 13
+
+
+      00FF2AFBH   CODE     ---       TM2_Isr
+      00FF296DH   CODE     ---       TM4_Isr
+*SFR* 00000089H   DATA     BYTE      TMOD
+*SFR* 00000088H.4 DATA     BIT       TR0
+*SFR* 00000088H.6 DATA     BIT       TR1
+*SFR* 000000C8H.2 DATA     BIT       TR2
+*SFR* 000000B0H.1 DATA     BIT       TXD
+      00FF27D4H   CODE     ---       UART1_Isr
+      00000008H   EDATA    ---       uart1_rx_buff
+      0000006CH   EDATA    ---       uart1_tx_buff
+      00FF29D6H   CODE     ---       UART2_Isr
+      00FF29F4H   CODE     ---       UART3_Isr
+      00FF2A12H   CODE     ---       UART4_Isr
+      00FF161DH   CODE     ---       uart_init
+      00FF00AEH   CODE     ---       uart_putbuff
+      00FF255FH   CODE     ---       uart_putchar
+      00FF29B8H   CODE     ---       uart_putstr
+*SFR* 000000F4H   DATA     BYTE      USBCON
+*SFR* 000000A6H   DATA     BYTE      VRTRIM
+*SFR* 000000C1H   DATA     BYTE      WDT_CONTR
+*SFR* 000000A6H   DATA     BYTE      WDTRST
+*SFR* 000000B0H.6 DATA     BIT       WR
+*SFR* 000000E9H   DATA     BYTE      WTST
+      0000014BH   EDATA    WORD      zf_delay_ms
+      0000014DH   EDATA    WORD      zf_delay_us
+
+
+
+SYMBOL TABLE OF MODULE:  .\Out_File\SEEKFREE (board)
+
+      VALUE       REP       CLASS    TYPE      SYMBOL NAME
+      ====================================================
+      ---         MODULE    ---      ---       board
+      00FF0056H   PUBLIC    CODE     ---       EnableGlobalIRQ
+      00FF21DEH   PUBLIC    CODE     ---       board_init
+      00FF1CCFH   PUBLIC    CODE     ---       set_clk
+      00FF005EH   PUBLIC    CODE     ---       DisableGlobalIRQ
+      00FF2AA1H   PUBLIC    CODE     ---       putchar
+      00000147H   PUBLIC    EDATA    LONG      sys_clk
+      00000094H   SFRSYM    DATA     BYTE      P0M0
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      000000BAH.7 SFRSYM    DATA     BIT       EAXFR
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EAH   SFRSYM    DATA     BYTE      CKCON
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000A6H   SFRSYM    DATA     BYTE      VRTRIM
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      0000009FH   SFRSYM    DATA     BYTE      IRTRIM
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000E9H   SFRSYM    DATA     BYTE      WTST
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000089H   SFRSYM    DATA     BYTE      TMOD
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 14
+
+
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000DEH   SFRSYM    DATA     BYTE      ADCCFG
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000A8H.7 SFRSYM    DATA     BIT       EA
+      000000E1H   SFRSYM    DATA     BYTE      P7M1
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000CBH   SFRSYM    DATA     BYTE      P6M1
+      000000E2H   SFRSYM    DATA     BYTE      P7M0
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000C9H   SFRSYM    DATA     BYTE      P5M1
+      000000CCH   SFRSYM    DATA     BYTE      P6M0
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000B3H   SFRSYM    DATA     BYTE      P4M1
+      000000CAH   SFRSYM    DATA     BYTE      P5M0
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      000000B1H   SFRSYM    DATA     BYTE      P3M1
+      000000B4H   SFRSYM    DATA     BYTE      P4M0
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000095H   SFRSYM    DATA     BYTE      P2M1
+      000000B2H   SFRSYM    DATA     BYTE      P3M0
+      00000080H   SFRSYM    DATA     BYTE      P0
+      00000091H   SFRSYM    DATA     BYTE      P1M1
+      00000096H   SFRSYM    DATA     BYTE      P2M0
+      00000092H   SFRSYM    DATA     BYTE      P1M0
+      00000093H   SFRSYM    DATA     BYTE      P0M1
+
+      00FF1CCFH   BLOCK     CODE     ---       LVL=0
+      00FF1CCFH   LINE      CODE     ---       #42
+      00FF1CCFH   LINE      CODE     ---       #45
+      00FF1CD2H   LINE      CODE     ---       #47
+      00FF1CE2H   LINE      CODE     ---       #50
+      00FF1CEFH   LINE      CODE     ---       #51
+      00FF1CF3H   LINE      CODE     ---       #52
+      00FF1CF3H   LINE      CODE     ---       #53
+      00FF1CF3H   LINE      CODE     ---       #54
+      00FF1CF3H   LINE      CODE     ---       #55
+      00FF1CF5H   LINE      CODE     ---       #56
+      00FF1D01H   LINE      CODE     ---       #59
+      00FF1D0EH   LINE      CODE     ---       #60
+      00FF1D12H   LINE      CODE     ---       #61
+      00FF1D12H   LINE      CODE     ---       #62
+      00FF1D12H   LINE      CODE     ---       #63
+      00FF1D12H   LINE      CODE     ---       #64
+      00FF1D14H   LINE      CODE     ---       #65
+      00FF1D20H   LINE      CODE     ---       #68
+      00FF1D2DH   LINE      CODE     ---       #69
+      00FF1D31H   LINE      CODE     ---       #70
+      00FF1D31H   LINE      CODE     ---       #71
+      00FF1D31H   LINE      CODE     ---       #72
+      00FF1D31H   LINE      CODE     ---       #73
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 15
+
+
+      00FF1D33H   LINE      CODE     ---       #74
+      00FF1D3FH   LINE      CODE     ---       #78
+      00FF1D4CH   LINE      CODE     ---       #79
+      00FF1D50H   LINE      CODE     ---       #80
+      00FF1D50H   LINE      CODE     ---       #81
+      00FF1D50H   LINE      CODE     ---       #82
+      00FF1D50H   LINE      CODE     ---       #83
+      00FF1D52H   LINE      CODE     ---       #84
+      00FF1D5EH   LINE      CODE     ---       #87
+      00FF1D6BH   LINE      CODE     ---       #88
+      00FF1D78H   LINE      CODE     ---       #89
+      00FF1D81H   LINE      CODE     ---       #90
+      00FF1D84H   LINE      CODE     ---       #91
+      00FF1D84H   LINE      CODE     ---       #92
+      00FF1D86H   LINE      CODE     ---       #93
+      00FF1D92H   LINE      CODE     ---       #96
+      00FF1D9FH   LINE      CODE     ---       #97
+      00FF1DACH   LINE      CODE     ---       #98
+      00FF1DB5H   LINE      CODE     ---       #99
+      00FF1DB8H   LINE      CODE     ---       #100
+      00FF1DBCH   LINE      CODE     ---       #101
+      00FF1DBEH   LINE      CODE     ---       #104
+      00FF1DC2H   LINE      CODE     ---       #106
+      00FF1DCFH   LINE      CODE     ---       #107
+      00FF1DDCH   LINE      CODE     ---       #108
+      00FF1DE5H   LINE      CODE     ---       #109
+      00FF1DE8H   LINE      CODE     ---       #110
+      00FF1DECH   LINE      CODE     ---       #111
+      00FF1DECH   LINE      CODE     ---       #113
+      00FF1DF0H   LINE      CODE     ---       #114
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF21DEH   BLOCK     CODE     ---       LVL=0
+      00FF21DEH   LINE      CODE     ---       #117
+      00FF21DEH   LINE      CODE     ---       #119
+      00FF21E1H   LINE      CODE     ---       #120
+      00FF21E4H   LINE      CODE     ---       #121
+      00FF21E7H   LINE      CODE     ---       #122
+      00FF21EAH   LINE      CODE     ---       #123
+      00FF21EDH   LINE      CODE     ---       #133
+      00FF21F4H   LINE      CODE     ---       #139
+      00FF21F7H   LINE      CODE     ---       #141
+      00FF21FAH   LINE      CODE     ---       #142
+      00FF21FDH   LINE      CODE     ---       #143
+      00FF2209H   LINE      CODE     ---       #145
+      00FF220CH   LINE      CODE     ---       #146
+      00FF220FH   LINE      CODE     ---       #147
+      00FF2212H   LINE      CODE     ---       #148
+      00FF2215H   LINE      CODE     ---       #149
+      00FF2218H   LINE      CODE     ---       #150
+      00FF221BH   LINE      CODE     ---       #151
+      00FF221EH   LINE      CODE     ---       #152
+      00FF2221H   LINE      CODE     ---       #153
+      00FF2224H   LINE      CODE     ---       #154
+      00FF2227H   LINE      CODE     ---       #155
+      00FF222AH   LINE      CODE     ---       #156
+      00FF222DH   LINE      CODE     ---       #157
+      00FF2230H   LINE      CODE     ---       #158
+      00FF2233H   LINE      CODE     ---       #159
+      00FF2236H   LINE      CODE     ---       #160
+      00FF2239H   LINE      CODE     ---       #162
+      00FF223CH   LINE      CODE     ---       #163
+      00FF223FH   LINE      CODE     ---       #164
+      00FF2242H   LINE      CODE     ---       #165
+      00FF2245H   LINE      CODE     ---       #166
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 16
+
+
+      00FF2248H   LINE      CODE     ---       #167
+      00FF224BH   LINE      CODE     ---       #168
+      00FF224EH   LINE      CODE     ---       #169
+      00FF2251H   LINE      CODE     ---       #170
+      00FF2254H   LINE      CODE     ---       #172
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2AA1H   BLOCK     CODE     ---       LVL=0
+      R15         REGSYM    ---      BYTE      c
+      00FF2AA1H   LINE      CODE     ---       #178
+      00FF2AA5H   LINE      CODE     ---       #180
+      00FF2AAAH   LINE      CODE     ---       #182
+      00FF2AACH   LINE      CODE     ---       #183
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF005EH   BLOCK     CODE     ---       LVL=0
+      00FF005EH   LINE      CODE     ---       #186
+      00FF005EH   LINE      CODE     ---       #188
+      00FF0060H   LINE      CODE     ---       #189
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF0056H   BLOCK     CODE     ---       LVL=0
+      00FF0056H   LINE      CODE     ---       #192
+      00FF0056H   LINE      CODE     ---       #194
+      00FF0058H   LINE      CODE     ---       #195
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       common
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 17
+
+
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+
+      ---         MODULE    ---      ---       ?C_START
+      00FF0000H   PUBLIC    CODE     ---       ?C?STARTUP
+      00FF0000H   PUBLIC    CODE     ---       ?C_STARTUP
+      000000D0H.6 SFRSYM    DATA     BIT       AC
+      000000E0H   SFRSYM    DATA     BYTE      ACC
+      000000F0H   SFRSYM    DATA     BYTE      B
+      000000FAH   SFRSYM    DATA     BYTE      CCAP0H
+      000000EAH   SFRSYM    DATA     BYTE      CCAP0L
+      000000FBH   SFRSYM    DATA     BYTE      CCAP1H
+      000000EBH   SFRSYM    DATA     BYTE      CCAP1L
+      000000FCH   SFRSYM    DATA     BYTE      CCAP2H
+      000000ECH   SFRSYM    DATA     BYTE      CCAP2L
+      000000FDH   SFRSYM    DATA     BYTE      CCAP3H
+      000000EDH   SFRSYM    DATA     BYTE      CCAP3L
+      000000FEH   SFRSYM    DATA     BYTE      CCAP4H
+      000000EEH   SFRSYM    DATA     BYTE      CCAP4L
+      000000DAH   SFRSYM    DATA     BYTE      CCAPM0
+      000000DBH   SFRSYM    DATA     BYTE      CCAPM1
+      000000DCH   SFRSYM    DATA     BYTE      CCAPM2
+      000000DDH   SFRSYM    DATA     BYTE      CCAPM3
+      000000DEH   SFRSYM    DATA     BYTE      CCAPM4
+      000000D8H.0 SFRSYM    DATA     BIT       CCF0
+      000000D8H.1 SFRSYM    DATA     BIT       CCF1
+      000000D8H.2 SFRSYM    DATA     BIT       CCF2
+      000000D8H.3 SFRSYM    DATA     BIT       CCF3
+      000000D8H.4 SFRSYM    DATA     BIT       CCF4
+      000000D8H   SFRSYM    DATA     BYTE      CCON
+      00000090H.3 SFRSYM    DATA     BIT       CEX0
+      00000090H.4 SFRSYM    DATA     BIT       CEX1
+      00000090H.5 SFRSYM    DATA     BIT       CEX2
+      00000090H.6 SFRSYM    DATA     BIT       CEX3
+      00000090H.7 SFRSYM    DATA     BIT       CEX4
+      000000D8H.7 SFRSYM    DATA     BIT       CF
+      000000F9H   SFRSYM    DATA     BYTE      CH
+      000000E9H   SFRSYM    DATA     BYTE      CL
+      000000D9H   SFRSYM    DATA     BYTE      CMOD
+      000000C8H.0 SFRSYM    DATA     BIT       CP_RL2
+      000000D8H.6 SFRSYM    DATA     BIT       CR
+      000000D0H.7 SFRSYM    DATA     BIT       CY
+      000000C8H.1 SFRSYM    DATA     BIT       C_T2
+      00000083H   SFRSYM    DATA     BYTE      DPH
+      00000082H   SFRSYM    DATA     BYTE      DPL
+      00000084H   SFRSYM    DATA     BYTE      DPXL
+      000000A8H.7 SFRSYM    DATA     BIT       EA
+      000000A8H.6 SFRSYM    DATA     BIT       EC
+      00000090H.2 SFRSYM    DATA     BIT       ECI
+      000000A8H.4 SFRSYM    DATA     BIT       ES
+      000000A8H.1 SFRSYM    DATA     BIT       ET0
+      000000A8H.3 SFRSYM    DATA     BIT       ET1
+      000000A8H.5 SFRSYM    DATA     BIT       ET2
+      000000A8H.0 SFRSYM    DATA     BIT       EX0
+      000000A8H.2 SFRSYM    DATA     BIT       EX1
+      000000C8H.3 SFRSYM    DATA     BIT       EXEN2
+      000000C8H.6 SFRSYM    DATA     BIT       EXF2
+      000000D0H.5 SFRSYM    DATA     BIT       F0
+      00000098H.7 SFRSYM    DATA     BIT       FE
+      000000A8H   SFRSYM    DATA     BYTE      IE0
+      00000088H.1 SFRSYM    DATA     BIT       IE0_
+      000000B1H   SFRSYM    DATA     BYTE      IE1
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 18
+
+
+      00000088H.3 SFRSYM    DATA     BIT       IE1_
+      000000B0H.2 SFRSYM    DATA     BIT       INT0
+      000000B0H.3 SFRSYM    DATA     BIT       INT1
+      000000B7H   SFRSYM    DATA     BYTE      IPH0
+      000000B8H   SFRSYM    DATA     BYTE      IPL0
+      00000088H.0 SFRSYM    DATA     BIT       IT0
+      00000088H.2 SFRSYM    DATA     BIT       IT1
+      000000D0H.2 SFRSYM    DATA     BIT       OV
+      000000D0H.0 SFRSYM    DATA     BIT       P
+      00000080H   SFRSYM    DATA     BYTE      P0
+      00000090H   SFRSYM    DATA     BYTE      P1
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000B8H.6 SFRSYM    DATA     BIT       PPC
+      000000B8H.4 SFRSYM    DATA     BIT       PS
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      000000D1H   SFRSYM    DATA     BYTE      PSW1
+      000000B8H.1 SFRSYM    DATA     BIT       PT0
+      000000B8H.3 SFRSYM    DATA     BIT       PT1
+      000000B8H.5 SFRSYM    DATA     BIT       PT2
+      000000B8H.0 SFRSYM    DATA     BIT       PX0
+      000000B8H.2 SFRSYM    DATA     BIT       PX1
+      00000098H.2 SFRSYM    DATA     BIT       RB8
+      000000CBH   SFRSYM    DATA     BYTE      RCAP2H
+      000000CAH   SFRSYM    DATA     BYTE      RCAP2L
+      000000C8H.5 SFRSYM    DATA     BIT       RCLK
+      000000B0H.7 SFRSYM    DATA     BIT       RD
+      00000098H.4 SFRSYM    DATA     BIT       REN
+      00000098H.0 SFRSYM    DATA     BIT       RI
+      000000D0H.3 SFRSYM    DATA     BIT       RS0
+      000000D0H.4 SFRSYM    DATA     BIT       RS1
+      000000B0H.0 SFRSYM    DATA     BIT       RXD
+      000000A9H   SFRSYM    DATA     BYTE      SADDR
+      000000B9H   SFRSYM    DATA     BYTE      SADEN
+      00000099H   SFRSYM    DATA     BYTE      SBUF
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      00000098H.7 SFRSYM    DATA     BIT       SM0
+      00000098H.6 SFRSYM    DATA     BIT       SM1
+      00000098H.5 SFRSYM    DATA     BIT       SM2
+      00000081H   SFRSYM    DATA     BYTE      SP
+      000000BEH   SFRSYM    DATA     BYTE      SPH
+      000000B0H.4 SFRSYM    DATA     BIT       T0
+      000000B0H.5 SFRSYM    DATA     BIT       T1
+      00000090H.0 SFRSYM    DATA     BIT       T2
+      000000C8H   SFRSYM    DATA     BYTE      T2CON
+      00000090H.1 SFRSYM    DATA     BIT       T2EX
+      000000C9H   SFRSYM    DATA     BYTE      T2MOD
+      00000098H.3 SFRSYM    DATA     BIT       TB8
+      000000C8H.4 SFRSYM    DATA     BIT       TCLK
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000088H.5 SFRSYM    DATA     BIT       TF0
+      00000088H.7 SFRSYM    DATA     BIT       TF1
+      000000C8H.7 SFRSYM    DATA     BIT       TF2
+      0000008CH   SFRSYM    DATA     BYTE      TH0
+      0000008DH   SFRSYM    DATA     BYTE      TH1
+      000000CDH   SFRSYM    DATA     BYTE      TH2
+      00000098H.1 SFRSYM    DATA     BIT       TI
+      0000008AH   SFRSYM    DATA     BYTE      TL0
+      0000008BH   SFRSYM    DATA     BYTE      TL1
+      000000CCH   SFRSYM    DATA     BYTE      TL2
+      00000089H   SFRSYM    DATA     BYTE      TMOD
+      00000088H.4 SFRSYM    DATA     BIT       TR0
+      00000088H.6 SFRSYM    DATA     BIT       TR1
+      000000C8H.2 SFRSYM    DATA     BIT       TR2
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 19
+
+
+      000000B0H.1 SFRSYM    DATA     BIT       TXD
+      000000A6H   SFRSYM    DATA     BYTE      WDTRST
+      000000B0H.6 SFRSYM    DATA     BIT       WR
+      00000800H   SYMBOL    NUMBER   ---       EDATALEN
+      00FF278FH   SYMBOL    CODE     ---       EDATALOOP
+      00000001H   SYMBOL    NUMBER   ---       EDF
+      00000001H   SYMBOL    NUMBER   ---       EMAP
+      00000000H   SYMBOL    NUMBER   ---       HDATALEN
+      00010000H   SYMBOL    NUMBER   ---       HDATASTART
+      00000000H   SYMBOL    NUMBER   ---       IBPSTACK
+      00000100H   SYMBOL    NUMBER   ---       IBPSTACKTOP
+      00000001H   SYMBOL    NUMBER   ---       INTR
+      00000001H   SYMBOL    NUMBER   ---       PAGM
+      00000003H   SYMBOL    NUMBER   ---       RDRG
+      00000001H   SYMBOL    NUMBER   ---       SRCM
+      00000800H   SYMBOL    NUMBER   ---       STACKSIZE
+      00FF2787H   SYMBOL    CODE     ---       STARTUP1
+      00000003H   SYMBOL    NUMBER   ---       WSA
+      00000003H   SYMBOL    NUMBER   ---       WSB
+      00000001H   SYMBOL    NUMBER   ---       XALE
+      00000000H   SYMBOL    NUMBER   ---       XBPSTACK
+      00010000H   SYMBOL    NUMBER   ---       XBPSTACKTOP
+      00008000H   SYMBOL    NUMBER   ---       XDATALEN
+      00FF279EH   SYMBOL    CODE     ---       XDATALOOP
+      00010000H   SYMBOL    NUMBER   ---       XDATASTART
+
+      00FF0000H   BLOCK     CODE     NEAR LAB  LVL=0
+      00FF0000H   LINE      CODE     ---       #183
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2787H   BLOCK     CODE     NEAR LAB  LVL=0
+      00FF2787H   LINE      CODE     ---       #188
+      00FF278AH   LINE      CODE     ---       #191
+      00FF278EH   LINE      CODE     ---       #192
+      00FF278FH   LINE      CODE     ---       #193
+      00FF2792H   LINE      CODE     ---       #194
+      00FF2794H   LINE      CODE     ---       #195
+      00FF2796H   LINE      CODE     ---       #199
+      00FF2799H   LINE      CODE     ---       #200
+      00FF279DH   LINE      CODE     ---       #201
+      00FF279EH   LINE      CODE     ---       #202
+      00FF279FH   LINE      CODE     ---       #203
+      00FF27A0H   LINE      CODE     ---       #204
+      00FF27A2H   LINE      CODE     ---       #205
+      00FF27A4H   LINE      CODE     ---       #235
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF27D1H   BLOCK     CODE     NEAR LAB  LVL=0
+      00FF27D1H   LINE      CODE     ---       #238
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       zf_delay
+      00FF2896H   PUBLIC    CODE     ---       delay_init
+      00FF2A62H   PUBLIC    CODE     ---       delay_ms
+      00FF2A30H   PUBLIC    CODE     ---       delay_us
+      0000014BH   PUBLIC    EDATA    WORD      zf_delay_ms
+      0000014DH   PUBLIC    EDATA    WORD      zf_delay_us
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 20
+
+
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+
+      00FF2896H   BLOCK     CODE     ---       LVL=0
+      00FF2896H   LINE      CODE     ---       #34
+      00FF2896H   LINE      CODE     ---       #36
+      00FF28A7H   LINE      CODE     ---       #37
+      00FF28B8H   LINE      CODE     ---       #38
+      00FF28CEH   LINE      CODE     ---       #40
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2A62H   BLOCK     CODE     ---       LVL=0
+      WR4         REGSYM    ---      WORD      ms
+      00FF2A64H   BLOCK     CODE     NEAR LAB  LVL=1
+      WR6         REGSYM    ---      WORD      i
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF2A62H   LINE      CODE     ---       #48
+      00FF2A64H   LINE      CODE     ---       #49
+      00FF2A64H   LINE      CODE     ---       #51
+      00FF2A64H   LINE      CODE     ---       #52
+      00FF2A68H   LINE      CODE     ---       #54
+      00FF2A70H   LINE      CODE     ---       #55
+      00FF2A78H   LINE      CODE     ---       #56
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2A30H   BLOCK     CODE     ---       LVL=0
+      DR0         REGSYM    ---      DWORD     us
+      00FF2A32H   BLOCK     CODE     NEAR LAB  LVL=1
+      WR6         REGSYM    ---      WORD      i
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF2A30H   LINE      CODE     ---       #64
+      00FF2A32H   LINE      CODE     ---       #65
+      00FF2A32H   LINE      CODE     ---       #67
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 21
+
+
+      00FF2A32H   LINE      CODE     ---       #68
+      00FF2A36H   LINE      CODE     ---       #70
+      00FF2A3EH   LINE      CODE     ---       #71
+      00FF2A48H   LINE      CODE     ---       #72
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       zf_pwm
+      00FF1FE1H   PUBLIC    CODE     ---       pwm_duty
+      00FF137CH   PUBLIC    CODE     ---       pwm_set_gpio
+      00FF1DF1H   PUBLIC    CODE     ---       pwm_freq
+      00FF1098H   PUBLIC    CODE     ---       pwm_init
+      00FF2DD3H   PUBLIC    HCONST   ---       PWM_CCR_ADDR
+      00FF2DF3H   PUBLIC    HCONST   ---       PWM_ARR_ADDR
+      00FF2DFBH   PUBLIC    HCONST   ---       PWM_CCER_ADDR
+      00FF2E0BH   PUBLIC    HCONST   ---       PWM_CCMR_ADDR
+      0000010AH   PUBLIC    EDATA    BYTE      ?pwm_init?BYTE
+      00000149H   PUBLIC    EDATA    BYTE      ?pwm_freq?BYTE
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+
+      00FF137CH   BLOCK     CODE     ---       LVL=0
+      WR6         REGSYM    ---      INT       pwmch
+      00FF137CH   LINE      CODE     ---       #49
+      00FF137CH   LINE      CODE     ---       #51
+      00FF14EFH   LINE      CODE     ---       #53
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 22
+
+
+      00FF14EFH   LINE      CODE     ---       #55
+      00FF14F3H   LINE      CODE     ---       #56
+      00FF14F6H   LINE      CODE     ---       #58
+      00FF14F6H   LINE      CODE     ---       #60
+      00FF14FAH   LINE      CODE     ---       #61
+      00FF14FDH   LINE      CODE     ---       #63
+      00FF14FDH   LINE      CODE     ---       #65
+      00FF1501H   LINE      CODE     ---       #66
+      00FF1504H   LINE      CODE     ---       #68
+      00FF1504H   LINE      CODE     ---       #70
+      00FF1508H   LINE      CODE     ---       #71
+      00FF150BH   LINE      CODE     ---       #73
+      00FF150BH   LINE      CODE     ---       #75
+      00FF150FH   LINE      CODE     ---       #76
+      00FF1512H   LINE      CODE     ---       #78
+      00FF1512H   LINE      CODE     ---       #80
+      00FF1516H   LINE      CODE     ---       #81
+      00FF1519H   LINE      CODE     ---       #84
+      00FF1519H   LINE      CODE     ---       #86
+      00FF151DH   LINE      CODE     ---       #87
+      00FF1520H   LINE      CODE     ---       #89
+      00FF1520H   LINE      CODE     ---       #91
+      00FF1524H   LINE      CODE     ---       #92
+      00FF1527H   LINE      CODE     ---       #94
+      00FF1527H   LINE      CODE     ---       #96
+      00FF152BH   LINE      CODE     ---       #97
+      00FF152EH   LINE      CODE     ---       #99
+      00FF152EH   LINE      CODE     ---       #101
+      00FF1532H   LINE      CODE     ---       #102
+      00FF1535H   LINE      CODE     ---       #104
+      00FF1535H   LINE      CODE     ---       #106
+      00FF1539H   LINE      CODE     ---       #107
+      00FF153CH   LINE      CODE     ---       #109
+      00FF153CH   LINE      CODE     ---       #111
+      00FF1540H   LINE      CODE     ---       #112
+      00FF1543H   LINE      CODE     ---       #115
+      00FF1543H   LINE      CODE     ---       #117
+      00FF1547H   LINE      CODE     ---       #118
+      00FF1549H   LINE      CODE     ---       #120
+      00FF1549H   LINE      CODE     ---       #122
+      00FF154DH   LINE      CODE     ---       #123
+      00FF154FH   LINE      CODE     ---       #125
+      00FF154FH   LINE      CODE     ---       #127
+      00FF1553H   LINE      CODE     ---       #128
+      00FF1555H   LINE      CODE     ---       #130
+      00FF1555H   LINE      CODE     ---       #132
+      00FF1559H   LINE      CODE     ---       #133
+      00FF155BH   LINE      CODE     ---       #135
+      00FF155BH   LINE      CODE     ---       #137
+      00FF155FH   LINE      CODE     ---       #138
+      00FF1561H   LINE      CODE     ---       #140
+      00FF1561H   LINE      CODE     ---       #142
+      00FF1565H   LINE      CODE     ---       #143
+      00FF1567H   LINE      CODE     ---       #147
+      00FF1567H   LINE      CODE     ---       #149
+      00FF156BH   LINE      CODE     ---       #150
+      00FF156DH   LINE      CODE     ---       #152
+      00FF156DH   LINE      CODE     ---       #154
+      00FF1571H   LINE      CODE     ---       #155
+      00FF1573H   LINE      CODE     ---       #157
+      00FF1573H   LINE      CODE     ---       #159
+      00FF1577H   LINE      CODE     ---       #160
+      00FF1579H   LINE      CODE     ---       #162
+      00FF1579H   LINE      CODE     ---       #164
+      00FF157DH   LINE      CODE     ---       #165
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 23
+
+
+      00FF157FH   LINE      CODE     ---       #167
+      00FF157FH   LINE      CODE     ---       #169
+      00FF1583H   LINE      CODE     ---       #170
+      00FF1585H   LINE      CODE     ---       #172
+      00FF1585H   LINE      CODE     ---       #174
+      00FF1589H   LINE      CODE     ---       #175
+      00FF158BH   LINE      CODE     ---       #177
+      00FF158BH   LINE      CODE     ---       #179
+      00FF158FH   LINE      CODE     ---       #180
+      00FF1591H   LINE      CODE     ---       #182
+      00FF1591H   LINE      CODE     ---       #184
+      00FF1595H   LINE      CODE     ---       #185
+      00FF1597H   LINE      CODE     ---       #189
+      00FF1597H   LINE      CODE     ---       #191
+      00FF159BH   LINE      CODE     ---       #192
+      00FF159DH   LINE      CODE     ---       #194
+      00FF159DH   LINE      CODE     ---       #196
+      00FF15A1H   LINE      CODE     ---       #197
+      00FF15A3H   LINE      CODE     ---       #199
+      00FF15A3H   LINE      CODE     ---       #201
+      00FF15A5H   LINE      CODE     ---       #202
+      00FF15A7H   LINE      CODE     ---       #204
+      00FF15A7H   LINE      CODE     ---       #206
+      00FF15ABH   LINE      CODE     ---       #207
+      00FF15ADH   LINE      CODE     ---       #210
+      00FF15ADH   LINE      CODE     ---       #212
+      00FF15B1H   LINE      CODE     ---       #213
+      00FF15B3H   LINE      CODE     ---       #215
+      00FF15B3H   LINE      CODE     ---       #217
+      00FF15B7H   LINE      CODE     ---       #218
+      00FF15B9H   LINE      CODE     ---       #220
+      00FF15B9H   LINE      CODE     ---       #222
+      00FF15BFH   LINE      CODE     ---       #223
+      00FF15C1H   LINE      CODE     ---       #225
+      00FF15C1H   LINE      CODE     ---       #227
+      00FF15C9H   LINE      CODE     ---       #228
+      00FF15CBH   LINE      CODE     ---       #232
+      00FF15CBH   LINE      CODE     ---       #234
+      00FF15D3H   LINE      CODE     ---       #235
+      00FF15D5H   LINE      CODE     ---       #237
+      00FF15D5H   LINE      CODE     ---       #239
+      00FF15DDH   LINE      CODE     ---       #240
+      00FF15DFH   LINE      CODE     ---       #242
+      00FF15DFH   LINE      CODE     ---       #244
+      00FF15E7H   LINE      CODE     ---       #245
+      00FF15E9H   LINE      CODE     ---       #247
+      00FF15E9H   LINE      CODE     ---       #249
+      00FF15F1H   LINE      CODE     ---       #250
+      00FF15F3H   LINE      CODE     ---       #254
+      00FF15F3H   LINE      CODE     ---       #256
+      00FF15FBH   LINE      CODE     ---       #257
+      00FF15FDH   LINE      CODE     ---       #259
+      00FF15FDH   LINE      CODE     ---       #261
+      00FF1605H   LINE      CODE     ---       #262
+      00FF1607H   LINE      CODE     ---       #264
+      00FF1607H   LINE      CODE     ---       #266
+      00FF160FH   LINE      CODE     ---       #267
+      00FF1611H   LINE      CODE     ---       #269
+      00FF1611H   LINE      CODE     ---       #271
+      00FF161CH   LINE      CODE     ---       #272
+      00FF161CH   LINE      CODE     ---       #275
+      00FF161CH   LINE      CODE     ---       #277
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF1098H   BLOCK     CODE     ---       LVL=0
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 24
+
+
+      WR14        REGSYM    ---      INT       pwmch
+      0000010CH   SYMBOL    EDATA    DWORD     freq
+      00000110H   SYMBOL    EDATA    DWORD     duty
+      00FF10A0H   BLOCK     CODE     NEAR LAB  LVL=1
+      DR4         REGSYM    ---      DWORD     match_temp
+      DR28        REGSYM    ---      DWORD     period_temp
+      WR26        REGSYM    ---      WORD      freq_div
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF1098H   LINE      CODE     ---       #290
+      00FF10A0H   LINE      CODE     ---       #291
+      00FF10A0H   LINE      CODE     ---       #295
+      00FF10A0H   LINE      CODE     ---       #298
+      00FF10A3H   LINE      CODE     ---       #301
+      00FF10A6H   LINE      CODE     ---       #305
+      00FF10B7H   LINE      CODE     ---       #306
+      00FF10B7H   LINE      CODE     ---       #307
+      00FF10C0H   LINE      CODE     ---       #309
+      00FF10E1H   LINE      CODE     ---       #312
+      00FF10EAH   LINE      CODE     ---       #315
+      00FF1115H   LINE      CODE     ---       #316
+      00FF1136H   LINE      CODE     ---       #319
+      00FF1182H   LINE      CODE     ---       #322
+      00FF1191H   LINE      CODE     ---       #323
+      00FF119CH   LINE      CODE     ---       #325
+      00FF11A5H   LINE      CODE     ---       #326
+      00FF11ABH   LINE      CODE     ---       #327
+      00FF11AEH   LINE      CODE     ---       #330
+      00FF11E6H   LINE      CODE     ---       #331
+      00FF1209H   LINE      CODE     ---       #334
+      00FF125BH   LINE      CODE     ---       #338
+      00FF126AH   LINE      CODE     ---       #339
+      00FF1275H   LINE      CODE     ---       #341
+      00FF127EH   LINE      CODE     ---       #342
+      00FF128BH   LINE      CODE     ---       #343
+      00FF128BH   LINE      CODE     ---       #346
+      00FF12B7H   LINE      CODE     ---       #347
+      00FF12E5H   LINE      CODE     ---       #350
+      00FF130BH   LINE      CODE     ---       #351
+      00FF1337H   LINE      CODE     ---       #354
+      00FF134EH   LINE      CODE     ---       #355
+      00FF1379H   LINE      CODE     ---       #360
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF1FE1H   BLOCK     CODE     ---       LVL=0
+      WR30        REGSYM    ---      INT       pwmch
+      DR24        REGSYM    ---      DWORD     duty
+      00FF1FE5H   BLOCK     CODE     NEAR LAB  LVL=1
+      DR0         REGSYM    ---      DWORD     match_temp
+      DR20        REGSYM    ---      DWORD     arr
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF1FE1H   LINE      CODE     ---       #370
+      00FF1FE5H   LINE      CODE     ---       #371
+      00FF1FE5H   LINE      CODE     ---       #373
+      00FF2029H   LINE      CODE     ---       #377
+      00FF204AH   LINE      CODE     ---       #381
+      00FF2070H   LINE      CODE     ---       #382
+      00FF2098H   LINE      CODE     ---       #386
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF1DF1H   BLOCK     CODE     ---       LVL=0
+      WR30        REGSYM    ---      INT       pwmch
+      DR24        REGSYM    ---      DWORD     freq
+      0000014FH   SYMBOL    EDATA    DWORD     duty
+      00FF1DF3H   BLOCK     CODE     NEAR LAB  LVL=1
+      DR0         REGSYM    ---      DWORD     match_temp
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 25
+
+
+      DR24        REGSYM    ---      DWORD     period_temp
+      WR28        REGSYM    ---      WORD      freq_div
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF1DF1H   LINE      CODE     ---       #397
+      00FF1DF3H   LINE      CODE     ---       #398
+      00FF1DF3H   LINE      CODE     ---       #401
+      00FF1DF3H   LINE      CODE     ---       #406
+      00FF1E00H   LINE      CODE     ---       #407
+      00FF1E00H   LINE      CODE     ---       #408
+      00FF1E09H   LINE      CODE     ---       #410
+      00FF1E2CH   LINE      CODE     ---       #414
+      00FF1E32H   LINE      CODE     ---       #417
+      00FF1E41H   LINE      CODE     ---       #418
+      00FF1E49H   LINE      CODE     ---       #419
+      00FF1E4BH   LINE      CODE     ---       #423
+      00FF1E5AH   LINE      CODE     ---       #424
+      00FF1E69H   LINE      CODE     ---       #425
+      00FF1E69H   LINE      CODE     ---       #428
+      00FF1E95H   LINE      CODE     ---       #429
+      00FF1EC3H   LINE      CODE     ---       #432
+      00FF1EE9H   LINE      CODE     ---       #433
+      00FF1F11H   LINE      CODE     ---       #436
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       zf_uart
+      00FF255FH   PUBLIC    CODE     ---       uart_putchar
+      00FF00AEH   PUBLIC    CODE     ---       uart_putbuff
+      00FF29B8H   PUBLIC    CODE     ---       uart_putstr
+      00FF161DH   PUBLIC    CODE     ---       uart_init
+      00000008H   PUBLIC    EDATA    ---       uart1_rx_buff
+      0000006CH   PUBLIC    EDATA    ---       uart1_tx_buff
+      000000D0H   PUBLIC    EDATA    ---       busy
+      000000FAH   PUBLIC    EDATA    BYTE      ?uart_init?BYTE
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000FEH   SFRSYM    DATA     BYTE      S4BUF
+      000000ADH   SFRSYM    DATA     BYTE      S3BUF
+      0000009BH   SFRSYM    DATA     BYTE      S2BUF
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      00000088H.6 SFRSYM    DATA     BIT       TR1
+      000000D3H   SFRSYM    DATA     BYTE      T4L
+      000000D5H   SFRSYM    DATA     BYTE      T3L
+      000000D7H   SFRSYM    DATA     BYTE      T2L
+      0000008BH   SFRSYM    DATA     BYTE      TL1
+      000000D2H   SFRSYM    DATA     BYTE      T4H
+      000000D4H   SFRSYM    DATA     BYTE      T3H
+      000000D6H   SFRSYM    DATA     BYTE      T2H
+      0000008DH   SFRSYM    DATA     BYTE      TH1
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000089H   SFRSYM    DATA     BYTE      TMOD
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 26
+
+
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      00000099H   SFRSYM    DATA     BYTE      SBUF
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      000000A8H.4 SFRSYM    DATA     BIT       ES
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000C9H   SFRSYM    DATA     BYTE      P5M1
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000CAH   SFRSYM    DATA     BYTE      P5M0
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+
+      00FF161DH   BLOCK     CODE     ---       LVL=0
+      WR24        REGSYM    ---      INT       uart_n
+      WR28        REGSYM    ---      INT       uart_rx_pin
+      WR30        REGSYM    ---      INT       uart_tx_pin
+      00000100H   SYMBOL    EDATA    DWORD     baud
+      WR26        REGSYM    ---      INT       tim_n
+      00FF1625H   BLOCK     CODE     NEAR LAB  LVL=1
+      WR6         REGSYM    ---      WORD      brt
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF161DH   LINE      CODE     ---       #48
+      00FF1625H   LINE      CODE     ---       #49
+      00FF1625H   LINE      CODE     ---       #52
+      00FF1648H   LINE      CODE     ---       #55
+      00FF1666H   LINE      CODE     ---       #57
+      00FF1666H   LINE      CODE     ---       #59
+      00FF166CH   LINE      CODE     ---       #61
+      00FF166FH   LINE      CODE     ---       #62
+      00FF1673H   LINE      CODE     ---       #63
+      00FF1677H   LINE      CODE     ---       #64
+      00FF167BH   LINE      CODE     ---       #65
+      00FF167EH   LINE      CODE     ---       #66
+      00FF1680H   LINE      CODE     ---       #67
+      00FF1685H   LINE      CODE     ---       #68
+      00FF1687H   LINE      CODE     ---       #69
+      00FF168DH   LINE      CODE     ---       #71
+      00FF1690H   LINE      CODE     ---       #72
+      00FF1694H   LINE      CODE     ---       #73
+      00FF1698H   LINE      CODE     ---       #74
+      00FF169BH   LINE      CODE     ---       #75
+      00FF169BH   LINE      CODE     ---       #76
+      00FF169EH   LINE      CODE     ---       #77
+      00FF16A8H   LINE      CODE     ---       #79
+      00FF16ACH   LINE      CODE     ---       #80
+      00FF16AEH   LINE      CODE     ---       #81
+      00FF16BAH   LINE      CODE     ---       #83
+      00FF16BDH   LINE      CODE     ---       #84
+      00FF16BFH   LINE      CODE     ---       #85
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 27
+
+
+      00FF16CBH   LINE      CODE     ---       #87
+      00FF16CEH   LINE      CODE     ---       #88
+      00FF16D0H   LINE      CODE     ---       #89
+      00FF16DCH   LINE      CODE     ---       #91
+      00FF16DFH   LINE      CODE     ---       #92
+      00FF16DFH   LINE      CODE     ---       #93
+      00FF16E4H   LINE      CODE     ---       #94
+      00FF16E6H   LINE      CODE     ---       #95
+      00FF16E7H   LINE      CODE     ---       #98
+      00FF16E7H   LINE      CODE     ---       #100
+      00FF16EDH   LINE      CODE     ---       #102
+      00FF16F0H   LINE      CODE     ---       #103
+      00FF16F4H   LINE      CODE     ---       #104
+      00FF16F8H   LINE      CODE     ---       #105
+      00FF16FBH   LINE      CODE     ---       #106
+      00FF16FBH   LINE      CODE     ---       #108
+      00FF16FEH   LINE      CODE     ---       #109
+      00FF170AH   LINE      CODE     ---       #111
+      00FF170EH   LINE      CODE     ---       #112
+      00FF1710H   LINE      CODE     ---       #113
+      00FF171CH   LINE      CODE     ---       #115
+      00FF171FH   LINE      CODE     ---       #116
+      00FF171FH   LINE      CODE     ---       #118
+      00FF1722H   LINE      CODE     ---       #119
+      00FF1727H   LINE      CODE     ---       #120
+      00FF1728H   LINE      CODE     ---       #123
+      00FF1728H   LINE      CODE     ---       #125
+      00FF172EH   LINE      CODE     ---       #127
+      00FF1731H   LINE      CODE     ---       #128
+      00FF1735H   LINE      CODE     ---       #129
+      00FF1739H   LINE      CODE     ---       #130
+      00FF173CH   LINE      CODE     ---       #131
+      00FF173EH   LINE      CODE     ---       #132
+      00FF1744H   LINE      CODE     ---       #134
+      00FF1747H   LINE      CODE     ---       #135
+      00FF174BH   LINE      CODE     ---       #136
+      00FF174FH   LINE      CODE     ---       #137
+      00FF1752H   LINE      CODE     ---       #138
+      00FF1752H   LINE      CODE     ---       #140
+      00FF1755H   LINE      CODE     ---       #141
+      00FF1761H   LINE      CODE     ---       #143
+      00FF1765H   LINE      CODE     ---       #144
+      00FF1767H   LINE      CODE     ---       #145
+      00FF1773H   LINE      CODE     ---       #147
+      00FF1776H   LINE      CODE     ---       #148
+      00FF1776H   LINE      CODE     ---       #150
+      00FF1779H   LINE      CODE     ---       #151
+      00FF177EH   LINE      CODE     ---       #152
+      00FF177FH   LINE      CODE     ---       #155
+      00FF177FH   LINE      CODE     ---       #157
+      00FF1785H   LINE      CODE     ---       #159
+      00FF1788H   LINE      CODE     ---       #160
+      00FF178CH   LINE      CODE     ---       #161
+      00FF1790H   LINE      CODE     ---       #162
+      00FF1793H   LINE      CODE     ---       #163
+      00FF1795H   LINE      CODE     ---       #164
+      00FF179BH   LINE      CODE     ---       #166
+      00FF179EH   LINE      CODE     ---       #167
+      00FF17A2H   LINE      CODE     ---       #168
+      00FF17A6H   LINE      CODE     ---       #169
+      00FF17A9H   LINE      CODE     ---       #170
+      00FF17A9H   LINE      CODE     ---       #172
+      00FF17ACH   LINE      CODE     ---       #173
+      00FF17B8H   LINE      CODE     ---       #175
+      00FF17BCH   LINE      CODE     ---       #176
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 28
+
+
+      00FF17BEH   LINE      CODE     ---       #177
+      00FF17CAH   LINE      CODE     ---       #179
+      00FF17CDH   LINE      CODE     ---       #180
+      00FF17D0H   LINE      CODE     ---       #181
+      00FF17D3H   LINE      CODE     ---       #182
+      00FF17D3H   LINE      CODE     ---       #183
+      00FF17D6H   LINE      CODE     ---       #184
+      00FF17DBH   LINE      CODE     ---       #185
+      00FF17DBH   LINE      CODE     ---       #188
+      00FF17DBH   LINE      CODE     ---       #190
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF255FH   BLOCK     CODE     ---       LVL=0
+      WR6         REGSYM    ---      INT       uart_n
+      R10         REGSYM    ---      BYTE      dat
+      00FF255FH   LINE      CODE     ---       #199
+      00FF2561H   LINE      CODE     ---       #201
+      00FF2573H   LINE      CODE     ---       #203
+      00FF2573H   LINE      CODE     ---       #204
+      00FF2579H   LINE      CODE     ---       #205
+      00FF257FH   LINE      CODE     ---       #206
+      00FF2582H   LINE      CODE     ---       #207
+      00FF2583H   LINE      CODE     ---       #208
+      00FF2583H   LINE      CODE     ---       #209
+      00FF2589H   LINE      CODE     ---       #210
+      00FF258FH   LINE      CODE     ---       #211
+      00FF2592H   LINE      CODE     ---       #212
+      00FF2593H   LINE      CODE     ---       #213
+      00FF2593H   LINE      CODE     ---       #214
+      00FF2599H   LINE      CODE     ---       #215
+      00FF259FH   LINE      CODE     ---       #216
+      00FF25A2H   LINE      CODE     ---       #217
+      00FF25A3H   LINE      CODE     ---       #218
+      00FF25A3H   LINE      CODE     ---       #219
+      00FF25A9H   LINE      CODE     ---       #220
+      00FF25AFH   LINE      CODE     ---       #221
+      00FF25B2H   LINE      CODE     ---       #222
+      00FF25B2H   LINE      CODE     ---       #223
+      00FF25B2H   LINE      CODE     ---       #224
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF00AEH   BLOCK     CODE     ---       LVL=0
+      00000153H   SYMBOL    EDATA    INT       uart_n
+      REG=3       REGSYM    ---      ---       p
+      00000155H   SYMBOL    EDATA    WORD      len
+      00FF00AEH   LINE      CODE     ---       #235
+      00FF00BAH   LINE      CODE     ---       #237
+      00FF00D8H   LINE      CODE     ---       #239
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF29B8H   BLOCK     CODE     ---       LVL=0
+      00000157H   SYMBOL    EDATA    INT       uart_n
+      REG=3       REGSYM    ---      ---       str
+      00FF29B8H   LINE      CODE     ---       #249
+      00FF29C0H   LINE      CODE     ---       #251
+      00FF29C2H   LINE      CODE     ---       #253
+      00FF29CEH   LINE      CODE     ---       #254
+      00FF29D3H   LINE      CODE     ---       #255
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       zf_gpio
+      00FF2363H   PUBLIC    CODE     ---       gpio_pull_set
+      00FF095CH   PUBLIC    CODE     ---       gpio_mode
+      00000094H   SFRSYM    DATA     BYTE      P0M0
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 29
+
+
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E1H   SFRSYM    DATA     BYTE      P7M1
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000CBH   SFRSYM    DATA     BYTE      P6M1
+      000000E2H   SFRSYM    DATA     BYTE      P7M0
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000C9H   SFRSYM    DATA     BYTE      P5M1
+      000000CCH   SFRSYM    DATA     BYTE      P6M0
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000B3H   SFRSYM    DATA     BYTE      P4M1
+      000000CAH   SFRSYM    DATA     BYTE      P5M0
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      000000B1H   SFRSYM    DATA     BYTE      P3M1
+      000000B4H   SFRSYM    DATA     BYTE      P4M0
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000095H   SFRSYM    DATA     BYTE      P2M1
+      000000B2H   SFRSYM    DATA     BYTE      P3M0
+      00000080H   SFRSYM    DATA     BYTE      P0
+      00000091H   SFRSYM    DATA     BYTE      P1M1
+      00000096H   SFRSYM    DATA     BYTE      P2M0
+      00000092H   SFRSYM    DATA     BYTE      P1M0
+      00000093H   SFRSYM    DATA     BYTE      P0M1
+
+      00FF2363H   BLOCK     CODE     ---       LVL=0
+      WR4         REGSYM    ---      INT       pin
+      WR2         REGSYM    ---      INT       pull
+      00FF2363H   LINE      CODE     ---       #33
+      00FF2367H   LINE      CODE     ---       #35
+      00FF236DH   LINE      CODE     ---       #37
+      00FF2399H   LINE      CODE     ---       #38
+      00FF239BH   LINE      CODE     ---       #39
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 30
+
+
+      00FF239FH   LINE      CODE     ---       #41
+      00FF23D0H   LINE      CODE     ---       #42
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF095CH   BLOCK     CODE     ---       LVL=0
+      WR4         REGSYM    ---      INT       pin
+      WR2         REGSYM    ---      INT       mode
+      00FF095CH   LINE      CODE     ---       #54
+      00FF0960H   LINE      CODE     ---       #56
+      00FF0967H   LINE      CODE     ---       #58
+      00FF096FH   LINE      CODE     ---       #60
+      00FF0987H   LINE      CODE     ---       #61
+      00FF0989H   LINE      CODE     ---       #62
+      00FF0989H   LINE      CODE     ---       #63
+      00FF098FH   LINE      CODE     ---       #65
+      00FF09A7H   LINE      CODE     ---       #66
+      00FF09A9H   LINE      CODE     ---       #67
+      00FF09A9H   LINE      CODE     ---       #68
+      00FF09AFH   LINE      CODE     ---       #70
+      00FF09C7H   LINE      CODE     ---       #71
+      00FF09C9H   LINE      CODE     ---       #72
+      00FF09C9H   LINE      CODE     ---       #74
+      00FF09CFH   LINE      CODE     ---       #76
+      00FF09E7H   LINE      CODE     ---       #77
+      00FF09E9H   LINE      CODE     ---       #78
+      00FF09E9H   LINE      CODE     ---       #79
+      00FF09EFH   LINE      CODE     ---       #81
+      00FF0A07H   LINE      CODE     ---       #82
+      00FF0A09H   LINE      CODE     ---       #83
+      00FF0A09H   LINE      CODE     ---       #84
+      00FF0A0FH   LINE      CODE     ---       #86
+      00FF0A27H   LINE      CODE     ---       #87
+      00FF0A29H   LINE      CODE     ---       #88
+      00FF0A29H   LINE      CODE     ---       #89
+      00FF0A2FH   LINE      CODE     ---       #91
+      00FF0A47H   LINE      CODE     ---       #92
+      00FF0A49H   LINE      CODE     ---       #93
+      00FF0A49H   LINE      CODE     ---       #94
+      00FF0A52H   LINE      CODE     ---       #96
+      00FF0A6AH   LINE      CODE     ---       #97
+      00FF0A6CH   LINE      CODE     ---       #98
+      00FF0A6DH   LINE      CODE     ---       #100
+      00FF0A76H   LINE      CODE     ---       #102
+      00FF0A7EH   LINE      CODE     ---       #104
+      00FF0A93H   LINE      CODE     ---       #105
+      00FF0A97H   LINE      CODE     ---       #106
+      00FF0A97H   LINE      CODE     ---       #107
+      00FF0A9DH   LINE      CODE     ---       #109
+      00FF0AB2H   LINE      CODE     ---       #110
+      00FF0AB6H   LINE      CODE     ---       #111
+      00FF0AB6H   LINE      CODE     ---       #112
+      00FF0ABCH   LINE      CODE     ---       #114
+      00FF0AD1H   LINE      CODE     ---       #115
+      00FF0AD5H   LINE      CODE     ---       #116
+      00FF0AD5H   LINE      CODE     ---       #118
+      00FF0ADBH   LINE      CODE     ---       #120
+      00FF0AF0H   LINE      CODE     ---       #121
+      00FF0AF4H   LINE      CODE     ---       #122
+      00FF0AF4H   LINE      CODE     ---       #123
+      00FF0AFAH   LINE      CODE     ---       #125
+      00FF0B0FH   LINE      CODE     ---       #126
+      00FF0B13H   LINE      CODE     ---       #127
+      00FF0B13H   LINE      CODE     ---       #128
+      00FF0B19H   LINE      CODE     ---       #130
+      00FF0B2EH   LINE      CODE     ---       #131
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 31
+
+
+      00FF0B32H   LINE      CODE     ---       #132
+      00FF0B32H   LINE      CODE     ---       #133
+      00FF0B38H   LINE      CODE     ---       #135
+      00FF0B4DH   LINE      CODE     ---       #136
+      00FF0B51H   LINE      CODE     ---       #137
+      00FF0B51H   LINE      CODE     ---       #138
+      00FF0B5AH   LINE      CODE     ---       #140
+      00FF0B71H   LINE      CODE     ---       #141
+      00FF0B71H   LINE      CODE     ---       #142
+      00FF0B74H   LINE      CODE     ---       #145
+      00FF0B7DH   LINE      CODE     ---       #147
+      00FF0B85H   LINE      CODE     ---       #149
+      00FF0B98H   LINE      CODE     ---       #150
+      00FF0B9CH   LINE      CODE     ---       #151
+      00FF0B9CH   LINE      CODE     ---       #152
+      00FF0BA2H   LINE      CODE     ---       #154
+      00FF0BB5H   LINE      CODE     ---       #155
+      00FF0BB9H   LINE      CODE     ---       #156
+      00FF0BB9H   LINE      CODE     ---       #157
+      00FF0BBFH   LINE      CODE     ---       #159
+      00FF0BD2H   LINE      CODE     ---       #160
+      00FF0BD6H   LINE      CODE     ---       #161
+      00FF0BD6H   LINE      CODE     ---       #163
+      00FF0BDCH   LINE      CODE     ---       #165
+      00FF0BEFH   LINE      CODE     ---       #166
+      00FF0BF3H   LINE      CODE     ---       #167
+      00FF0BF3H   LINE      CODE     ---       #168
+      00FF0BF9H   LINE      CODE     ---       #170
+      00FF0C0CH   LINE      CODE     ---       #171
+      00FF0C10H   LINE      CODE     ---       #172
+      00FF0C10H   LINE      CODE     ---       #173
+      00FF0C16H   LINE      CODE     ---       #175
+      00FF0C29H   LINE      CODE     ---       #176
+      00FF0C2DH   LINE      CODE     ---       #177
+      00FF0C2DH   LINE      CODE     ---       #178
+      00FF0C33H   LINE      CODE     ---       #180
+      00FF0C46H   LINE      CODE     ---       #181
+      00FF0C4AH   LINE      CODE     ---       #182
+      00FF0C4AH   LINE      CODE     ---       #183
+      00FF0C53H   LINE      CODE     ---       #185
+      00FF0C66H   LINE      CODE     ---       #186
+      00FF0C6AH   LINE      CODE     ---       #187
+      00FF0C6BH   LINE      CODE     ---       #189
+      00FF0C74H   LINE      CODE     ---       #191
+      00FF0C7CH   LINE      CODE     ---       #193
+      00FF0C8FH   LINE      CODE     ---       #194
+      00FF0C91H   LINE      CODE     ---       #195
+      00FF0C91H   LINE      CODE     ---       #196
+      00FF0C97H   LINE      CODE     ---       #198
+      00FF0CAAH   LINE      CODE     ---       #199
+      00FF0CACH   LINE      CODE     ---       #200
+      00FF0CACH   LINE      CODE     ---       #201
+      00FF0CB2H   LINE      CODE     ---       #203
+      00FF0CC5H   LINE      CODE     ---       #204
+      00FF0CC7H   LINE      CODE     ---       #205
+      00FF0CC7H   LINE      CODE     ---       #207
+      00FF0CCDH   LINE      CODE     ---       #209
+      00FF0CE0H   LINE      CODE     ---       #210
+      00FF0CE2H   LINE      CODE     ---       #211
+      00FF0CE2H   LINE      CODE     ---       #212
+      00FF0CE8H   LINE      CODE     ---       #214
+      00FF0CFBH   LINE      CODE     ---       #215
+      00FF0CFDH   LINE      CODE     ---       #216
+      00FF0CFDH   LINE      CODE     ---       #217
+      00FF0D03H   LINE      CODE     ---       #219
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 32
+
+
+      00FF0D16H   LINE      CODE     ---       #220
+      00FF0D18H   LINE      CODE     ---       #221
+      00FF0D18H   LINE      CODE     ---       #222
+      00FF0D1EH   LINE      CODE     ---       #224
+      00FF0D31H   LINE      CODE     ---       #225
+      00FF0D33H   LINE      CODE     ---       #226
+      00FF0D33H   LINE      CODE     ---       #227
+      00FF0D39H   LINE      CODE     ---       #229
+      00FF0D4EH   LINE      CODE     ---       #230
+      00FF0D52H   LINE      CODE     ---       #231
+      00FF0D52H   LINE      CODE     ---       #233
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       isr
+      00FF27D4H   PUBLIC    CODE     ---       UART1_Isr
+      00FF29D6H   PUBLIC    CODE     ---       UART2_Isr
+      00FF29F4H   PUBLIC    CODE     ---       UART3_Isr
+      00FF2A12H   PUBLIC    CODE     ---       UART4_Isr
+      00FF0012H   PUBLIC    CODE     ---       INT0_Isr
+      00FF001AH   PUBLIC    CODE     ---       INT1_Isr
+      00FF2AE3H   PUBLIC    CODE     ---       INT2_Isr
+      00FF2AEBH   PUBLIC    CODE     ---       INT3_Isr
+      00FF2AF3H   PUBLIC    CODE     ---       INT4_Isr
+      00FF2AFBH   PUBLIC    CODE     ---       TM2_Isr
+      00000159H   PUBLIC    EDATA    BYTE      download_flag
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000C7H   SFRSYM    DATA     BYTE      IAP_CONTR
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      00000099H   SFRSYM    DATA     BYTE      SBUF
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 33
+
+
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+
+      00FF27D4H   BLOCK     CODE     ---       LVL=0
+      00FF27D8H   BLOCK     CODE     NEAR LAB  LVL=1
+      R11         REGSYM    ---      BYTE      res
+      0000015AH   SYMBOL    EDATA    BYTE      dwon_count
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF27D4H   LINE      CODE     ---       #24
+      00FF27D8H   LINE      CODE     ---       #25
+      00FF27D8H   LINE      CODE     ---       #28
+      00FF27DDH   LINE      CODE     ---       #30
+      00FF27E0H   LINE      CODE     ---       #31
+      00FF27E5H   LINE      CODE     ---       #32
+      00FF27E5H   LINE      CODE     ---       #33
+      00FF27EAH   LINE      CODE     ---       #35
+      00FF27EDH   LINE      CODE     ---       #36
+      00FF27EFH   LINE      CODE     ---       #38
+      00FF27F2H   LINE      CODE     ---       #40
+      00FF27F8H   LINE      CODE     ---       #41
+      00FF2808H   LINE      CODE     ---       #43
+      00FF280BH   LINE      CODE     ---       #44
+      00FF280DH   LINE      CODE     ---       #48
+      00FF2812H   LINE      CODE     ---       #49
+      00FF2812H   LINE      CODE     ---       #51
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF29D6H   BLOCK     CODE     ---       LVL=0
+      00FF29D6H   LINE      CODE     ---       #56
+      00FF29DAH   LINE      CODE     ---       #58
+      00FF29DFH   LINE      CODE     ---       #60
+      00FF29E2H   LINE      CODE     ---       #61
+      00FF29E7H   LINE      CODE     ---       #62
+      00FF29E7H   LINE      CODE     ---       #63
+      00FF29ECH   LINE      CODE     ---       #65
+      00FF29EFH   LINE      CODE     ---       #68
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF29F4H   BLOCK     CODE     ---       LVL=0
+      00FF29F4H   LINE      CODE     ---       #73
+      00FF29F8H   LINE      CODE     ---       #75
+      00FF29FDH   LINE      CODE     ---       #77
+      00FF2A00H   LINE      CODE     ---       #78
+      00FF2A05H   LINE      CODE     ---       #79
+      00FF2A05H   LINE      CODE     ---       #80
+      00FF2A0AH   LINE      CODE     ---       #82
+      00FF2A0DH   LINE      CODE     ---       #85
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2A12H   BLOCK     CODE     ---       LVL=0
+      00FF2A12H   LINE      CODE     ---       #90
+      00FF2A16H   LINE      CODE     ---       #92
+      00FF2A1BH   LINE      CODE     ---       #94
+      00FF2A1EH   LINE      CODE     ---       #95
+      00FF2A23H   LINE      CODE     ---       #96
+      00FF2A23H   LINE      CODE     ---       #97
+      00FF2A28H   LINE      CODE     ---       #99
+      00FF2A2BH   LINE      CODE     ---       #114
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF0012H   BLOCK     CODE     ---       LVL=0
+      00FF0012H   LINE      CODE     ---       #118
+      00FF0012H   LINE      CODE     ---       #122
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 34
+
+
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF001AH   BLOCK     CODE     ---       LVL=0
+      00FF001AH   LINE      CODE     ---       #123
+      00FF001AH   LINE      CODE     ---       #126
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2AE3H   BLOCK     CODE     ---       LVL=0
+      00FF2AE3H   LINE      CODE     ---       #127
+      00FF2AE5H   LINE      CODE     ---       #129
+      00FF2AE8H   LINE      CODE     ---       #130
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2AEBH   BLOCK     CODE     ---       LVL=0
+      00FF2AEBH   LINE      CODE     ---       #131
+      00FF2AEDH   LINE      CODE     ---       #133
+      00FF2AF0H   LINE      CODE     ---       #136
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2AF3H   BLOCK     CODE     ---       LVL=0
+      00FF2AF3H   LINE      CODE     ---       #138
+      00FF2AF5H   LINE      CODE     ---       #140
+      00FF2AF8H   LINE      CODE     ---       #141
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2AFBH   BLOCK     CODE     ---       LVL=0
+      00FF2AFBH   LINE      CODE     ---       #144
+      00FF2AFDH   LINE      CODE     ---       #146
+      00FF2B00H   LINE      CODE     ---       #148
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       main
+      00FF2994H   PUBLIC    CODE     ---       main
+      00FF2859H   PUBLIC    CODE     ---       _m
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EAH   SFRSYM    DATA     BYTE      CKCON
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000E9H   SFRSYM    DATA     BYTE      WTST
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 35
+
+
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+
+      00FF2994H   BLOCK     CODE     ---       LVL=0
+      00FF2994H   LINE      CODE     ---       #46
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2859H   BLOCK     CODE     ---       LVL=0
+      00FF2859H   LINE      CODE     ---       #46
+      00FF2859H   LINE      CODE     ---       #48
+      00FF285CH   LINE      CODE     ---       #49
+      00FF285FH   LINE      CODE     ---       #50
+      00FF2862H   LINE      CODE     ---       #51
+      00FF286EH   LINE      CODE     ---       #52
+      00FF2871H   LINE      CODE     ---       #54
+      00FF2876H   LINE      CODE     ---       #57
+      00FF2879H   LINE      CODE     ---       #58
+      00FF287CH   LINE      CODE     ---       #59
+      00FF287FH   LINE      CODE     ---       #60
+      00FF2882H   LINE      CODE     ---       #61
+      00FF2885H   LINE      CODE     ---       #66
+      00FF2888H   LINE      CODE     ---       #67
+      00FF288BH   LINE      CODE     ---       #68
+      00FF288EH   LINE      CODE     ---       #69
+      00FF2894H   LINE      CODE     ---       #70
+      00FF2894H   LINE      CODE     ---       #73
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       comparator
+      00FF000EH   PUBLIC    CODE     ---       comparator_falling
+      00FF2A79H   PUBLIC    CODE     ---       comparator_open_isr
+      00FF0016H   PUBLIC    CODE     ---       comparator_rising
+      00FF293AH   PUBLIC    CODE     ---       comparator_init
+      00FF0006H   PUBLIC    CODE     ---       comparator_result_get
+      00FF0046H   PUBLIC    CODE     ---       comparator_select_a
+      00FF2AAFH   PUBLIC    CODE     ---       comparator_select_b
+      00FF2ABDH   PUBLIC    CODE     ---       comparator_select_c
+      00FF001EH   PUBLIC    CODE     ---       comparator_close_isr
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 36
+
+
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+
+      00FF0046H   BLOCK     CODE     ---       LVL=0
+      00FF0046H   LINE      CODE     ---       #39
+      00FF0046H   LINE      CODE     ---       #41
+      00FF0052H   LINE      CODE     ---       #42
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2AAFH   BLOCK     CODE     ---       LVL=0
+      00FF2AAFH   LINE      CODE     ---       #51
+      00FF2AAFH   LINE      CODE     ---       #53
+      00FF2ABCH   LINE      CODE     ---       #54
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2ABDH   BLOCK     CODE     ---       LVL=0
+      00FF2ABDH   LINE      CODE     ---       #63
+      00FF2ABDH   LINE      CODE     ---       #65
+      00FF2ACAH   LINE      CODE     ---       #66
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF0016H   BLOCK     CODE     ---       LVL=0
+      00FF0016H   LINE      CODE     ---       #75
+      00FF0016H   LINE      CODE     ---       #78
+      00FF0019H   LINE      CODE     ---       #79
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF000EH   BLOCK     CODE     ---       LVL=0
+      00FF000EH   LINE      CODE     ---       #88
+      00FF000EH   LINE      CODE     ---       #91
+      00FF0011H   LINE      CODE     ---       #92
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF0006H   BLOCK     CODE     ---       LVL=0
+      00FF0006H   LINE      CODE     ---       #101
+      00FF0006H   LINE      CODE     ---       #103
+      00FF000AH   LINE      CODE     ---       #104
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF001EH   BLOCK     CODE     ---       LVL=0
+      00FF001EH   LINE      CODE     ---       #113
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 37
+
+
+      00FF001EH   LINE      CODE     ---       #115
+      00FF0021H   LINE      CODE     ---       #116
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2A79H   BLOCK     CODE     ---       LVL=0
+      00FF2A79H   LINE      CODE     ---       #126
+      00FF2A79H   LINE      CODE     ---       #129
+      00FF2A7CH   LINE      CODE     ---       #132
+      00FF2A88H   LINE      CODE     ---       #134
+      00FF2A8BH   LINE      CODE     ---       #135
+      00FF2A8BH   LINE      CODE     ---       #138
+      00FF2A8EH   LINE      CODE     ---       #139
+      00FF2A8EH   LINE      CODE     ---       #140
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF293AH   BLOCK     CODE     ---       LVL=0
+      00FF293AH   LINE      CODE     ---       #149
+      00FF293AH   LINE      CODE     ---       #151
+      00FF2945H   LINE      CODE     ---       #152
+      00FF2950H   LINE      CODE     ---       #153
+      00FF295BH   LINE      CODE     ---       #154
+      00FF2966H   LINE      CODE     ---       #156
+      00FF2969H   LINE      CODE     ---       #157
+      00FF296CH   LINE      CODE     ---       #158
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       pit_timer
+      00FF2099H   PUBLIC    CODE     ---       led_control
+      00FF0D53H   PUBLIC    CODE     ---       pit_motor_control
+      00FF2ACBH   PUBLIC    CODE     ---       led_init
+      00FF23D1H   PUBLIC    CODE     ---       TM1_Isr
+      00FF2439H   PUBLIC    CODE     ---       pit_timer_init
+      00000133H   PUBLIC    EDATA    DWORD     pit_count
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      00000088H.6 SFRSYM    DATA     BIT       TR1
+      000000D3H   SFRSYM    DATA     BYTE      T4L
+      0000008BH   SFRSYM    DATA     BYTE      TL1
+      000000D2H   SFRSYM    DATA     BYTE      T4H
+      0000008DH   SFRSYM    DATA     BYTE      TH1
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000A8H.3 SFRSYM    DATA     BIT       ET1
+      000000A8H.1 SFRSYM    DATA     BIT       ET0
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      000000C0H.4 SFRSYM    DATA     BIT       P44
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000089H   SFRSYM    DATA     BYTE      TMOD
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 38
+
+
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+
+      00FF2099H   BLOCK     CODE     ---       LVL=0
+      00FF2099H   LINE      CODE     ---       #49
+      00FF2099H   LINE      CODE     ---       #52
+      00FF20A0H   LINE      CODE     ---       #55
+      00FF20B1H   LINE      CODE     ---       #57
+      00FF20B3H   LINE      CODE     ---       #58
+      00FF20B4H   LINE      CODE     ---       #59
+      00FF20BDH   LINE      CODE     ---       #61
+      00FF20BFH   LINE      CODE     ---       #62
+      00FF20C0H   LINE      CODE     ---       #64
+      00FF20C8H   LINE      CODE     ---       #67
+      00FF20D7H   LINE      CODE     ---       #69
+      00FF20E0H   LINE      CODE     ---       #70
+      00FF20E1H   LINE      CODE     ---       #72
+      00FF20E7H   LINE      CODE     ---       #75
+      00FF20F6H   LINE      CODE     ---       #77
+      00FF20FFH   LINE      CODE     ---       #78
+      00FF2100H   LINE      CODE     ---       #80
+      00FF2107H   LINE      CODE     ---       #83
+      00FF2116H   LINE      CODE     ---       #85
+      00FF211FH   LINE      CODE     ---       #86
+      00FF2120H   LINE      CODE     ---       #88
+      00FF2127H   LINE      CODE     ---       #91
+      00FF2136H   LINE      CODE     ---       #93
+      00FF213FH   LINE      CODE     ---       #94
+      00FF2140H   LINE      CODE     ---       #96
+      00FF2147H   LINE      CODE     ---       #99
+      00FF2149H   LINE      CODE     ---       #100
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF0D53H   BLOCK     CODE     ---       LVL=0
+      00FF0D55H   BLOCK     CODE     NEAR LAB  LVL=1
+      00000137H   SYMBOL    EDATA    BYTE      gpio_state
+      00000138H   SYMBOL    EDATA    WORD      stall_time_out_check
+      R15         REGSYM    ---      BYTE      pin_state
+      0000013AH   SYMBOL    EDATA    BYTE      oled_pin_state
+      00FF0D86H   BLOCK     CODE     NEAR LAB  LVL=2
+      ---         BLOCKEND  ---      ---       LVL=2
+      00FF0E64H   BLOCK     CODE     NEAR LAB  LVL=2
+      R7          REGSYM    ---      BYTE      motor_next_step_flag
+      WR8         REGSYM    ---      WORD      temp_commutation_time
+      ---         BLOCKEND  ---      ---       LVL=2
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF0D53H   LINE      CODE     ---       #103
+      00FF0D55H   LINE      CODE     ---       #104
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 39
+
+
+      00FF0D55H   LINE      CODE     ---       #109
+      00FF0D55H   LINE      CODE     ---       #112
+      00FF0D86H   LINE      CODE     ---       #114
+      00FF0D86H   LINE      CODE     ---       #115
+      00FF0D86H   LINE      CODE     ---       #117
+      00FF0D88H   LINE      CODE     ---       #118
+      00FF0D8BH   LINE      CODE     ---       #119
+      00FF0D8EH   LINE      CODE     ---       #120
+      00FF0D94H   LINE      CODE     ---       #121
+      00FF0D9AH   LINE      CODE     ---       #125
+      00FF0D9DH   LINE      CODE     ---       #126
+      00FF0D9DH   LINE      CODE     ---       #128
+      00FF0DA2H   LINE      CODE     ---       #130
+      00FF0DA5H   LINE      CODE     ---       #131
+      00FF0DA8H   LINE      CODE     ---       #132
+      00FF0DABH   LINE      CODE     ---       #133
+      00FF0DAEH   LINE      CODE     ---       #135
+      00FF0DAEH   LINE      CODE     ---       #136
+      00FF0DC0H   LINE      CODE     ---       #137
+      00FF0DC8H   LINE      CODE     ---       #139
+      00FF0DCEH   LINE      CODE     ---       #140
+      00FF0DD6H   LINE      CODE     ---       #141
+      00FF0DDAH   LINE      CODE     ---       #142
+      00FF0DDEH   LINE      CODE     ---       #143
+      00FF0DE2H   LINE      CODE     ---       #144
+      00FF0DE6H   LINE      CODE     ---       #145
+      00FF0DEAH   LINE      CODE     ---       #146
+      00FF0E08H   LINE      CODE     ---       #148
+      00FF0E0CH   LINE      CODE     ---       #150
+      00FF0E0FH   LINE      CODE     ---       #151
+      00FF0E12H   LINE      CODE     ---       #152
+      00FF0E15H   LINE      CODE     ---       #153
+      00FF0E18H   LINE      CODE     ---       #155
+      00FF0E1BH   LINE      CODE     ---       #158
+      00FF0E1FH   LINE      CODE     ---       #161
+      00FF0E22H   LINE      CODE     ---       #162
+      00FF0E25H   LINE      CODE     ---       #166
+      00FF0E2DH   LINE      CODE     ---       #167
+      00FF0E3AH   LINE      CODE     ---       #169
+      00FF0E44H   LINE      CODE     ---       #171
+      00FF0E4CH   LINE      CODE     ---       #172
+      00FF0E4CH   LINE      CODE     ---       #173
+      00FF0E59H   LINE      CODE     ---       #175
+      00FF0E61H   LINE      CODE     ---       #176
+      00FF0E61H   LINE      CODE     ---       #178
+      00FF0E61H   LINE      CODE     ---       #210
+      00FF0E64H   LINE      CODE     ---       #211
+      00FF0E64H   LINE      CODE     ---       #212
+      00FF0E64H   LINE      CODE     ---       #213
+      00FF0E66H   LINE      CODE     ---       #214
+      00FF0E72H   LINE      CODE     ---       #216
+      00FF0E84H   LINE      CODE     ---       #217
+      00FF0E90H   LINE      CODE     ---       #220
+      00FF0E96H   LINE      CODE     ---       #222
+      00FF0E96H   LINE      CODE     ---       #224
+      00FF0E98H   LINE      CODE     ---       #229
+      00FF0E9FH   LINE      CODE     ---       #231
+      00FF0EA2H   LINE      CODE     ---       #233
+      00FF0EA2H   LINE      CODE     ---       #236
+      00FF0EA9H   LINE      CODE     ---       #238
+      00FF0EACH   LINE      CODE     ---       #239
+      00FF0EAFH   LINE      CODE     ---       #240
+      00FF0EB2H   LINE      CODE     ---       #241
+      00FF0EB5H   LINE      CODE     ---       #243
+      00FF0EBBH   LINE      CODE     ---       #245
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 40
+
+
+      00FF0ED2H   LINE      CODE     ---       #247
+      00FF0ED6H   LINE      CODE     ---       #249
+      00FF0EE4H   LINE      CODE     ---       #251
+      00FF0EEEH   LINE      CODE     ---       #253
+      00FF0F11H   LINE      CODE     ---       #255
+      00FF0F30H   LINE      CODE     ---       #257
+      00FF0F33H   LINE      CODE     ---       #259
+      00FF0F36H   LINE      CODE     ---       #260
+      00FF0F38H   LINE      CODE     ---       #264
+      00FF0F4AH   LINE      CODE     ---       #266
+      00FF0F50H   LINE      CODE     ---       #267
+      00FF0F56H   LINE      CODE     ---       #268
+      00FF0F5CH   LINE      CODE     ---       #269
+      00FF0F5CH   LINE      CODE     ---       #274
+      00FF0F66H   LINE      CODE     ---       #277
+      00FF0F6CH   LINE      CODE     ---       #279
+      00FF0F72H   LINE      CODE     ---       #280
+      00FF0F76H   LINE      CODE     ---       #282
+      00FF0F79H   LINE      CODE     ---       #284
+      00FF0F7CH   LINE      CODE     ---       #286
+      00FF0F7FH   LINE      CODE     ---       #288
+      00FF0F85H   LINE      CODE     ---       #289
+      00FF0F85H   LINE      CODE     ---       #292
+      00FF0F9AH   LINE      CODE     ---       #294
+      00FF0F9DH   LINE      CODE     ---       #295
+      00FF0FA0H   LINE      CODE     ---       #296
+      00FF0FA3H   LINE      CODE     ---       #297
+      00FF0FA6H   LINE      CODE     ---       #299
+      00FF0FA9H   LINE      CODE     ---       #301
+      00FF0FACH   LINE      CODE     ---       #302
+      00FF0FAEH   LINE      CODE     ---       #303
+      00FF0FAEH   LINE      CODE     ---       #305
+      00FF0FB1H   LINE      CODE     ---       #306
+      00FF0FB1H   LINE      CODE     ---       #308
+      00FF0FB7H   LINE      CODE     ---       #310
+      00FF0FBDH   LINE      CODE     ---       #312
+      00FF0FC3H   LINE      CODE     ---       #313
+      00FF0FC7H   LINE      CODE     ---       #314
+      00FF0FC9H   LINE      CODE     ---       #318
+      00FF0FDBH   LINE      CODE     ---       #320
+      00FF0FE1H   LINE      CODE     ---       #321
+      00FF0FE7H   LINE      CODE     ---       #322
+      00FF0FE7H   LINE      CODE     ---       #326
+      00FF0FF1H   LINE      CODE     ---       #328
+      00FF0FFBH   LINE      CODE     ---       #330
+      00FF1003H   LINE      CODE     ---       #331
+      00FF1003H   LINE      CODE     ---       #332
+      00FF100DH   LINE      CODE     ---       #334
+      00FF1015H   LINE      CODE     ---       #335
+      00FF1015H   LINE      CODE     ---       #343
+      00FF101FH   LINE      CODE     ---       #345
+      00FF1029H   LINE      CODE     ---       #347
+      00FF1031H   LINE      CODE     ---       #348
+      00FF1037H   LINE      CODE     ---       #350
+      00FF103FH   LINE      CODE     ---       #351
+      00FF1041H   LINE      CODE     ---       #355
+      00FF1047H   LINE      CODE     ---       #356
+      00FF104DH   LINE      CODE     ---       #358
+      00FF1055H   LINE      CODE     ---       #359
+      00FF1055H   LINE      CODE     ---       #372
+      00FF105CH   LINE      CODE     ---       #373
+      00FF105CH   LINE      CODE     ---       #377
+      00FF105EH   LINE      CODE     ---       #378
+      00FF105EH   LINE      CODE     ---       #380
+      00FF1061H   LINE      CODE     ---       #381
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 41
+
+
+      00FF1064H   LINE      CODE     ---       #382
+      00FF1067H   LINE      CODE     ---       #383
+      00FF106DH   LINE      CODE     ---       #384
+      00FF1071H   LINE      CODE     ---       #386
+      00FF1073H   LINE      CODE     ---       #387
+      00FF1073H   LINE      CODE     ---       #389
+      00FF107BH   LINE      CODE     ---       #392
+      00FF1081H   LINE      CODE     ---       #393
+      00FF1083H   LINE      CODE     ---       #396
+      00FF1088H   LINE      CODE     ---       #397
+      00FF1088H   LINE      CODE     ---       #399
+      00FF108AH   LINE      CODE     ---       #400
+      00FF108AH   LINE      CODE     ---       #401
+      00FF108AH   LINE      CODE     ---       #403
+      00FF108CH   LINE      CODE     ---       #404
+      00FF108FH   LINE      CODE     ---       #405
+      00FF1092H   LINE      CODE     ---       #406
+      00FF1095H   LINE      CODE     ---       #408
+      00FF1095H   LINE      CODE     ---       #409
+      00FF1095H   LINE      CODE     ---       #410
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF23D1H   BLOCK     CODE     ---       LVL=0
+      00FF23D1H   LINE      CODE     ---       #419
+      00FF23E7H   LINE      CODE     ---       #421
+      00FF23F1H   LINE      CODE     ---       #422
+      00FF23F6H   LINE      CODE     ---       #424
+      00FF23FCH   LINE      CODE     ---       #425
+      00FF23FCH   LINE      CODE     ---       #427
+      00FF2405H   LINE      CODE     ---       #430
+      00FF240DH   LINE      CODE     ---       #432
+      00FF240EH   LINE      CODE     ---       #433
+      00FF2410H   LINE      CODE     ---       #437
+      00FF2416H   LINE      CODE     ---       #439
+      00FF241CH   LINE      CODE     ---       #440
+      00FF241CH   LINE      CODE     ---       #442
+      00FF241CH   LINE      CODE     ---       #443
+      00FF241FH   LINE      CODE     ---       #444
+      00FF2422H   LINE      CODE     ---       #445
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2439H   BLOCK     CODE     ---       LVL=0
+      00FF243BH   BLOCK     CODE     NEAR LAB  LVL=1
+      R15         REGSYM    ---      BYTE      freq_div
+      WR6         REGSYM    ---      WORD      period_temp
+      WR6         REGSYM    ---      WORD      temp
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF2439H   LINE      CODE     ---       #454
+      00FF243BH   LINE      CODE     ---       #455
+      00FF243BH   LINE      CODE     ---       #456
+      00FF243BH   LINE      CODE     ---       #457
+      00FF243BH   LINE      CODE     ---       #458
+      00FF243BH   LINE      CODE     ---       #459
+      00FF243BH   LINE      CODE     ---       #461
+      00FF243EH   LINE      CODE     ---       #462
+      00FF2461H   LINE      CODE     ---       #463
+      00FF2471H   LINE      CODE     ---       #464
+      00FF2477H   LINE      CODE     ---       #466
+      00FF2482H   LINE      CODE     ---       #467
+      00FF2486H   LINE      CODE     ---       #468
+      00FF248AH   LINE      CODE     ---       #469
+      00FF248EH   LINE      CODE     ---       #470
+      00FF2490H   LINE      CODE     ---       #471
+      00FF2492H   LINE      CODE     ---       #473
+      00FF2498H   LINE      CODE     ---       #474
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 42
+
+
+      00FF249DH   LINE      CODE     ---       #475
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2ACBH   BLOCK     CODE     ---       LVL=0
+      00FF2ACBH   LINE      CODE     ---       #484
+      00FF2ACBH   LINE      CODE     ---       #486
+      00FF2AD6H   LINE      CODE     ---       #487
+      00FF2AD8H   LINE      CODE     ---       #488
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       battery
+      00FF24A0H   PUBLIC    CODE     ---       battery_init
+      00FF2503H   PUBLIC    CODE     ---       battery_voltage_get
+      0000013BH   PUBLIC    EDATA    WORD      battery_voltage
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000DEH   SFRSYM    DATA     BYTE      ADCCFG
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+      00010800H   SYMBOL    XDATA    ---       adc_dma_buff
+
+      00FF2503H   BLOCK     CODE     ---       LVL=0
+      WR4         REGSYM    ---      WORD      pin_voltage
+      0000013DH   SYMBOL    EDATA    DWORD     low_power_num
+      WR4         REGSYM    ---      WORD      adc_reg_value
+      00FF2503H   LINE      CODE     ---       #39
+      00FF2503H   LINE      CODE     ---       #40
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 43
+
+
+      00FF2503H   LINE      CODE     ---       #45
+      00FF2509H   LINE      CODE     ---       #46
+      00FF2515H   LINE      CODE     ---       #47
+      00FF2526H   LINE      CODE     ---       #50
+      00FF2533H   LINE      CODE     ---       #52
+      00FF2539H   LINE      CODE     ---       #54
+      00FF2543H   LINE      CODE     ---       #55
+      00FF2554H   LINE      CODE     ---       #57
+      00FF2557H   LINE      CODE     ---       #58
+      00FF2557H   LINE      CODE     ---       #62
+      00FF255DH   LINE      CODE     ---       #63
+      00FF255DH   LINE      CODE     ---       #65
+      00FF255EH   LINE      CODE     ---       #66
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF24A0H   BLOCK     CODE     ---       LVL=0
+      00FF24A0H   LINE      CODE     ---       #75
+      00FF24A0H   LINE      CODE     ---       #78
+      00FF24ABH   LINE      CODE     ---       #80
+      00FF24AEH   LINE      CODE     ---       #81
+      00FF24BBH   LINE      CODE     ---       #82
+      00FF24BEH   LINE      CODE     ---       #84
+      00FF24C6H   LINE      CODE     ---       #85
+      00FF24CFH   LINE      CODE     ---       #86
+      00FF24D8H   LINE      CODE     ---       #87
+      00FF24E0H   LINE      CODE     ---       #88
+      00FF24E7H   LINE      CODE     ---       #89
+      00FF24EEH   LINE      CODE     ---       #90
+      00FF24F7H   LINE      CODE     ---       #91
+      00FF2500H   LINE      CODE     ---       #94
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       motor_control
+      00FF1F12H   PUBLIC    CODE     ---       motor_power_on_beep
+      00FF0026H   PUBLIC    CODE     ---       tim4_reconfig
+      00FF214AH   PUBLIC    CODE     ---       motor_init
+      00FF2817H   PUBLIC    CODE     ---       motor_commutation
+      00FF0096H   PUBLIC    CODE     ---       motor_stop
+      00FF17DCH   PUBLIC    CODE     ---       TM0_Isr
+      00FF296DH   PUBLIC    CODE     ---       TM4_Isr
+      00FF226FH   PUBLIC    CODE     ---       comparator_isr
+      00FF0066H   PUBLIC    CODE     ---       motor_next_step
+      000000D5H   PUBLIC    EDATA    ---       motor
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      00000088H.4 SFRSYM    DATA     BIT       TR0
+      000000D3H   SFRSYM    DATA     BYTE      T4L
+      0000008AH   SFRSYM    DATA     BYTE      TL0
+      000000D2H   SFRSYM    DATA     BYTE      T4H
+      0000008CH   SFRSYM    DATA     BYTE      TH0
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000A8H.1 SFRSYM    DATA     BIT       ET0
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 44
+
+
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      000000A0H.5 SFRSYM    DATA     BIT       P25
+      000000A0H.4 SFRSYM    DATA     BIT       P24
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000089H   SFRSYM    DATA     BYTE      TMOD
+      000000A0H.3 SFRSYM    DATA     BIT       P23
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000A0H.2 SFRSYM    DATA     BIT       P22
+      000000A0H.1 SFRSYM    DATA     BIT       P21
+      000000A0H.0 SFRSYM    DATA     BIT       P20
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+      00FF2E82H   SYMBOL    HCONST   ---       ?tpl?0001
+      000000FDH   SYMBOL    EDATA    BYTE      xc_flag
+      000000FEH   SYMBOL    EDATA    WORD      temp_commutation_time
+
+      00FF0066H   BLOCK     CODE     ---       LVL=0
+      00FF0066H   LINE      CODE     ---       #48
+      00FF0066H   LINE      CODE     ---       #50
+      00FF006BH   LINE      CODE     ---       #51
+      00FF006DH   LINE      CODE     ---       #53
+      00FF0077H   LINE      CODE     ---       #54
+      00FF0080H   LINE      CODE     ---       #55
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2817H   BLOCK     CODE     ---       LVL=0
+      00FF2817H   LINE      CODE     ---       #64
+      00FF2817H   LINE      CODE     ---       #66
+      00FF282EH   LINE      CODE     ---       #68
+      00FF282EH   LINE      CODE     ---       #70
+      00FF2835H   LINE      CODE     ---       #72
+      00FF2835H   LINE      CODE     ---       #73
+      00FF2835H   LINE      CODE     ---       #75
+      00FF283CH   LINE      CODE     ---       #77
+      00FF283CH   LINE      CODE     ---       #78
+      00FF283CH   LINE      CODE     ---       #80
+      00FF2843H   LINE      CODE     ---       #82
+      00FF2843H   LINE      CODE     ---       #83
+      00FF2843H   LINE      CODE     ---       #85
+      00FF284AH   LINE      CODE     ---       #87
+      00FF284AH   LINE      CODE     ---       #88
+      00FF284AH   LINE      CODE     ---       #90
+      00FF2851H   LINE      CODE     ---       #92
+      00FF2851H   LINE      CODE     ---       #93
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 45
+
+
+      00FF2851H   LINE      CODE     ---       #95
+      00FF2858H   LINE      CODE     ---       #97
+      00FF2858H   LINE      CODE     ---       #98
+      00FF2858H   LINE      CODE     ---       #99
+      00FF2858H   LINE      CODE     ---       #100
+      00FF2858H   LINE      CODE     ---       #102
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF0026H   BLOCK     CODE     ---       LVL=0
+      WR6         REGSYM    ---      WORD      temp
+      00FF0026H   LINE      CODE     ---       #112
+      00FF0026H   LINE      CODE     ---       #113
+      00FF0026H   LINE      CODE     ---       #116
+      00FF0029H   LINE      CODE     ---       #117
+      00FF002DH   LINE      CODE     ---       #118
+      00FF0037H   LINE      CODE     ---       #119
+      00FF003AH   LINE      CODE     ---       #120
+      00FF003DH   LINE      CODE     ---       #121
+      00FF0040H   LINE      CODE     ---       #122
+      00FF0040H   LINE      CODE     ---       #123
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF296DH   BLOCK     CODE     ---       LVL=0
+      00FF296DH   LINE      CODE     ---       #132
+      00FF2973H   LINE      CODE     ---       #134
+      00FF2976H   LINE      CODE     ---       #136
+      00FF2987H   LINE      CODE     ---       #139
+      00FF298DH   LINE      CODE     ---       #140
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF17DCH   BLOCK     CODE     ---       LVL=0
+      00FF17F4H   BLOCK     CODE     NEAR LAB  LVL=1
+      WR6         REGSYM    ---      WORD      tim_com
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF17DCH   LINE      CODE     ---       #152
+      00FF17F4H   LINE      CODE     ---       #153
+      00FF17F4H   LINE      CODE     ---       #157
+      00FF17FFH   LINE      CODE     ---       #159
+      00FF180BH   LINE      CODE     ---       #162
+      00FF180EH   LINE      CODE     ---       #164
+      00FF1811H   LINE      CODE     ---       #166
+      00FF1817H   LINE      CODE     ---       #168
+      00FF182CH   LINE      CODE     ---       #171
+      00FF182EH   LINE      CODE     ---       #172
+      00FF1832H   LINE      CODE     ---       #173
+      00FF1836H   LINE      CODE     ---       #174
+      00FF1838H   LINE      CODE     ---       #175
+      00FF183AH   LINE      CODE     ---       #178
+      00FF1853H   LINE      CODE     ---       #180
+      00FF185BH   LINE      CODE     ---       #182
+      00FF1867H   LINE      CODE     ---       #183
+      00FF1871H   LINE      CODE     ---       #185
+      00FF1892H   LINE      CODE     ---       #188
+      00FF189CH   LINE      CODE     ---       #191
+      00FF18C8H   LINE      CODE     ---       #194
+      00FF18D0H   LINE      CODE     ---       #196
+      00FF18D6H   LINE      CODE     ---       #197
+      00FF18D8H   LINE      CODE     ---       #204
+      00FF18E2H   LINE      CODE     ---       #205
+      00FF18E8H   LINE      CODE     ---       #207
+      00FF18EBH   LINE      CODE     ---       #208
+      00FF18F1H   LINE      CODE     ---       #209
+      00FF18F1H   LINE      CODE     ---       #212
+      00FF18F1H   LINE      CODE     ---       #213
+      00FF18F1H   LINE      CODE     ---       #217
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 46
+
+
+      00FF18F3H   LINE      CODE     ---       #218
+      00FF18F8H   LINE      CODE     ---       #220
+      00FF18FEH   LINE      CODE     ---       #225
+      00FF1901H   LINE      CODE     ---       #227
+      00FF1903H   LINE      CODE     ---       #228
+      00FF1905H   LINE      CODE     ---       #229
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF226FH   BLOCK     CODE     ---       LVL=0
+      00FF2285H   BLOCK     CODE     NEAR LAB  LVL=1
+      WR6         REGSYM    ---      WORD      tim_com
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF226FH   LINE      CODE     ---       #240
+      00FF2285H   LINE      CODE     ---       #241
+      00FF2285H   LINE      CODE     ---       #243
+      00FF229FH   LINE      CODE     ---       #246
+      00FF22AFH   LINE      CODE     ---       #248
+      00FF22B4H   LINE      CODE     ---       #256
+      00FF22B7H   LINE      CODE     ---       #257
+      00FF22BAH   LINE      CODE     ---       #258
+      00FF22BDH   LINE      CODE     ---       #259
+      00FF22C0H   LINE      CODE     ---       #262
+      00FF22C2H   LINE      CODE     ---       #263
+      00FF22C6H   LINE      CODE     ---       #264
+      00FF22CAH   LINE      CODE     ---       #265
+      00FF22CCH   LINE      CODE     ---       #266
+      00FF22CEH   LINE      CODE     ---       #270
+      00FF22D1H   LINE      CODE     ---       #274
+      00FF22D4H   LINE      CODE     ---       #275
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF1F12H   BLOCK     CODE     ---       LVL=0
+      WR8         REGSYM    ---      WORD      volume
+      00FF1F16H   BLOCK     CODE     NEAR LAB  LVL=1
+      00000100H   SYMBOL    EDATA    ---       frequency_spectrum
+      WR14        REGSYM    ---      WORD      beep_duty
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF1F12H   LINE      CODE     ---       #286
+      00FF1F16H   LINE      CODE     ---       #287
+      00FF1F16H   LINE      CODE     ---       #288
+      00FF1F27H   LINE      CODE     ---       #290
+      00FF1F29H   LINE      CODE     ---       #292
+      00FF1F2FH   LINE      CODE     ---       #294
+      00FF1F33H   LINE      CODE     ---       #295
+      00FF1F33H   LINE      CODE     ---       #298
+      00FF1F35H   LINE      CODE     ---       #299
+      00FF1F37H   LINE      CODE     ---       #300
+      00FF1F39H   LINE      CODE     ---       #301
+      00FF1F3BH   LINE      CODE     ---       #302
+      00FF1F3DH   LINE      CODE     ---       #303
+      00FF1F3FH   LINE      CODE     ---       #305
+      00FF1F54H   LINE      CODE     ---       #306
+      00FF1F61H   LINE      CODE     ---       #307
+      00FF1F68H   LINE      CODE     ---       #310
+      00FF1F6AH   LINE      CODE     ---       #311
+      00FF1F6CH   LINE      CODE     ---       #312
+      00FF1F6EH   LINE      CODE     ---       #313
+      00FF1F70H   LINE      CODE     ---       #314
+      00FF1F72H   LINE      CODE     ---       #315
+      00FF1F74H   LINE      CODE     ---       #316
+      00FF1F89H   LINE      CODE     ---       #317
+      00FF1F96H   LINE      CODE     ---       #318
+      00FF1F9DH   LINE      CODE     ---       #321
+      00FF1F9FH   LINE      CODE     ---       #322
+      00FF1FA1H   LINE      CODE     ---       #323
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 47
+
+
+      00FF1FA3H   LINE      CODE     ---       #324
+      00FF1FA5H   LINE      CODE     ---       #325
+      00FF1FA7H   LINE      CODE     ---       #326
+      00FF1FA9H   LINE      CODE     ---       #327
+      00FF1FBEH   LINE      CODE     ---       #328
+      00FF1FCBH   LINE      CODE     ---       #329
+      00FF1FD2H   LINE      CODE     ---       #331
+      00FF1FDEH   LINE      CODE     ---       #332
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF0096H   BLOCK     CODE     ---       LVL=0
+      00FF0096H   LINE      CODE     ---       #341
+      00FF0096H   LINE      CODE     ---       #343
+      00FF009BH   LINE      CODE     ---       #344
+      00FF009EH   LINE      CODE     ---       #345
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF214AH   BLOCK     CODE     ---       LVL=0
+      00FF214AH   LINE      CODE     ---       #355
+      00FF214AH   LINE      CODE     ---       #358
+      00FF2150H   LINE      CODE     ---       #359
+      00FF2154H   LINE      CODE     ---       #360
+      00FF2159H   LINE      CODE     ---       #361
+      00FF215FH   LINE      CODE     ---       #362
+      00FF2163H   LINE      CODE     ---       #363
+      00FF2167H   LINE      CODE     ---       #364
+      00FF216DH   LINE      CODE     ---       #365
+      00FF2171H   LINE      CODE     ---       #367
+      00FF2174H   LINE      CODE     ---       #369
+      00FF2177H   LINE      CODE     ---       #370
+      00FF217AH   LINE      CODE     ---       #373
+      00FF217DH   LINE      CODE     ---       #374
+      00FF2180H   LINE      CODE     ---       #375
+      00FF2183H   LINE      CODE     ---       #376
+      00FF2186H   LINE      CODE     ---       #379
+      00FF21ABH   LINE      CODE     ---       #381
+      00FF21AEH   LINE      CODE     ---       #382
+      00FF21B1H   LINE      CODE     ---       #383
+      00FF21B8H   LINE      CODE     ---       #385
+      00FF21BBH   LINE      CODE     ---       #386
+      00FF21BEH   LINE      CODE     ---       #387
+      00FF21C1H   LINE      CODE     ---       #388
+      00FF21C4H   LINE      CODE     ---       #391
+      00FF21C7H   LINE      CODE     ---       #392
+      00FF21CAH   LINE      CODE     ---       #395
+      00FF21CDH   LINE      CODE     ---       #396
+      00FF21D0H   LINE      CODE     ---       #399
+      00FF21D4H   LINE      CODE     ---       #400
+      00FF21D7H   LINE      CODE     ---       #405
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       sine_control
+      00FF1B98H   PUBLIC    CODE     ---       sine_start
+      00FF28CFH   PUBLIC    CODE     ---       sine_init
+      00FF2B03H   PUBLIC    HCONST   ---       sine_pwm_arr
+      00000141H   PUBLIC    EDATA    INT       motor_a_position
+      00000143H   PUBLIC    EDATA    INT       motor_b_position
+      00000145H   PUBLIC    EDATA    INT       motor_c_position
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 48
+
+
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+
+      00FF28CFH   BLOCK     CODE     ---       LVL=0
+      00FF28CFH   LINE      CODE     ---       #47
+      00FF28CFH   LINE      CODE     ---       #50
+      00FF28D5H   LINE      CODE     ---       #51
+      00FF28DDH   LINE      CODE     ---       #52
+      00FF28E5H   LINE      CODE     ---       #55
+      00FF28F2H   LINE      CODE     ---       #56
+      00FF28FBH   LINE      CODE     ---       #59
+      00FF2904H   LINE      CODE     ---       #60
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF1B98H   BLOCK     CODE     ---       LVL=0
+      R9          REGSYM    ---      BYTE      duty
+      00FF1B9AH   BLOCK     CODE     NEAR LAB  LVL=1
+      WR2         REGSYM    ---      WORD      temp
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF1B98H   LINE      CODE     ---       #71
+      00FF1B9AH   LINE      CODE     ---       #72
+      00FF1B9AH   LINE      CODE     ---       #73
+      00FF1B9AH   LINE      CODE     ---       #75
+      00FF1BA4H   LINE      CODE     ---       #76
+      00FF1BAAH   LINE      CODE     ---       #78
+      00FF1BB2H   LINE      CODE     ---       #79
+      00FF1BB2H   LINE      CODE     ---       #81
+      00FF1BBCH   LINE      CODE     ---       #82
+      00FF1BC2H   LINE      CODE     ---       #84
+      00FF1BCAH   LINE      CODE     ---       #85
+      00FF1BCAH   LINE      CODE     ---       #87
+      00FF1BD4H   LINE      CODE     ---       #88
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 49
+
+
+      00FF1BDAH   LINE      CODE     ---       #90
+      00FF1BE2H   LINE      CODE     ---       #91
+      00FF1BE2H   LINE      CODE     ---       #94
+      00FF1C24H   LINE      CODE     ---       #96
+      00FF1C2FH   LINE      CODE     ---       #97
+      00FF1C36H   LINE      CODE     ---       #99
+      00FF1C70H   LINE      CODE     ---       #100
+      00FF1C7BH   LINE      CODE     ---       #101
+      00FF1C82H   LINE      CODE     ---       #103
+      00FF1CBCH   LINE      CODE     ---       #104
+      00FF1CC7H   LINE      CODE     ---       #105
+      00FF1CCEH   LINE      CODE     ---       #107
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       pwm_out
+      00FF2905H   PUBLIC    CODE     ---       pwm_out_duty_update
+      00FF1A5CH   PUBLIC    CODE     ---       pwm_out_init
+      00FF2A8EH   PUBLIC    CODE     ---       pwm_brake
+      00FF25B3H   PUBLIC    CODE     ---       pwm_b_an_output
+      00FF2601H   PUBLIC    CODE     ---       pwm_a_bn_output
+      00FF264FH   PUBLIC    CODE     ---       pwm_c_an_output
+      00FF269DH   PUBLIC    CODE     ---       pwm_a_cn_output
+      00FF26EBH   PUBLIC    CODE     ---       pwm_c_bn_output
+      00FF2739H   PUBLIC    CODE     ---       pwm_b_cn_output
+      00FF2A49H   PUBLIC    CODE     ---       pwm_close_output
+      00FF2AD9H   PUBLIC    CODE     ---       delay_500ns
+      0000015BH   PUBLIC    EDATA    BYTE      g_use_complementary
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      000000A0H.5 SFRSYM    DATA     BIT       P25
+      000000A0H.4 SFRSYM    DATA     BIT       P24
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      000000A0H.3 SFRSYM    DATA     BIT       P23
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000A0H.2 SFRSYM    DATA     BIT       P22
+      000000A0H.1 SFRSYM    DATA     BIT       P21
+      000000A0H.0 SFRSYM    DATA     BIT       P20
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 50
+
+
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+
+      00FF2AD9H   BLOCK     CODE     ---       LVL=0
+      00FF2AD9H   LINE      CODE     ---       #38
+      00FF2AD9H   LINE      CODE     ---       #40
+      00FF2ADAH   LINE      CODE     ---       #41
+      00FF2ADBH   LINE      CODE     ---       #42
+      00FF2ADCH   LINE      CODE     ---       #43
+      00FF2ADDH   LINE      CODE     ---       #44
+      00FF2ADEH   LINE      CODE     ---       #45
+      00FF2ADFH   LINE      CODE     ---       #46
+      00FF2AE0H   LINE      CODE     ---       #47
+      00FF2AE1H   LINE      CODE     ---       #48
+      00FF2AE2H   LINE      CODE     ---       #49
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2A8EH   BLOCK     CODE     ---       LVL=0
+      00FF2A8EH   LINE      CODE     ---       #58
+      00FF2A8EH   LINE      CODE     ---       #60
+      00FF2A9AH   LINE      CODE     ---       #61
+      00FF2A9CH   LINE      CODE     ---       #62
+      00FF2A9EH   LINE      CODE     ---       #63
+      00FF2AA0H   LINE      CODE     ---       #64
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2A49H   BLOCK     CODE     ---       LVL=0
+      00FF2A49H   LINE      CODE     ---       #73
+      00FF2A49H   LINE      CODE     ---       #75
+      00FF2A4BH   LINE      CODE     ---       #76
+      00FF2A4DH   LINE      CODE     ---       #77
+      00FF2A4FH   LINE      CODE     ---       #79
+      00FF2A51H   LINE      CODE     ---       #80
+      00FF2A53H   LINE      CODE     ---       #81
+      00FF2A55H   LINE      CODE     ---       #83
+      00FF2A61H   LINE      CODE     ---       #84
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2601H   BLOCK     CODE     ---       LVL=0
+      R15         REGSYM    ---      BYTE      use_comp
+      00FF2601H   LINE      CODE     ---       #93
+      00FF2605H   LINE      CODE     ---       #95
+      00FF2608H   LINE      CODE     ---       #96
+      00FF260CH   LINE      CODE     ---       #99
+      00FF2619H   LINE      CODE     ---       #100
+      00FF2621H   LINE      CODE     ---       #101
+      00FF2623H   LINE      CODE     ---       #102
+      00FF2625H   LINE      CODE     ---       #105
+      00FF2632H   LINE      CODE     ---       #106
+      00FF263AH   LINE      CODE     ---       #107
+      00FF2647H   LINE      CODE     ---       #108
+      00FF2647H   LINE      CODE     ---       #109
+      00FF2649H   LINE      CODE     ---       #110
+      00FF264CH   LINE      CODE     ---       #111
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF269DH   BLOCK     CODE     ---       LVL=0
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 51
+
+
+      R15         REGSYM    ---      BYTE      use_comp
+      00FF269DH   LINE      CODE     ---       #120
+      00FF26A1H   LINE      CODE     ---       #122
+      00FF26A4H   LINE      CODE     ---       #123
+      00FF26A8H   LINE      CODE     ---       #125
+      00FF26B5H   LINE      CODE     ---       #126
+      00FF26BDH   LINE      CODE     ---       #127
+      00FF26BFH   LINE      CODE     ---       #128
+      00FF26C1H   LINE      CODE     ---       #131
+      00FF26CEH   LINE      CODE     ---       #132
+      00FF26D6H   LINE      CODE     ---       #133
+      00FF26E3H   LINE      CODE     ---       #134
+      00FF26E3H   LINE      CODE     ---       #135
+      00FF26E5H   LINE      CODE     ---       #136
+      00FF26E8H   LINE      CODE     ---       #137
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2739H   BLOCK     CODE     ---       LVL=0
+      R15         REGSYM    ---      BYTE      use_comp
+      00FF2739H   LINE      CODE     ---       #146
+      00FF273DH   LINE      CODE     ---       #148
+      00FF2740H   LINE      CODE     ---       #149
+      00FF2744H   LINE      CODE     ---       #151
+      00FF2751H   LINE      CODE     ---       #152
+      00FF2759H   LINE      CODE     ---       #153
+      00FF275BH   LINE      CODE     ---       #154
+      00FF275DH   LINE      CODE     ---       #157
+      00FF276AH   LINE      CODE     ---       #158
+      00FF2772H   LINE      CODE     ---       #159
+      00FF277FH   LINE      CODE     ---       #160
+      00FF277FH   LINE      CODE     ---       #161
+      00FF2781H   LINE      CODE     ---       #162
+      00FF2784H   LINE      CODE     ---       #164
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF25B3H   BLOCK     CODE     ---       LVL=0
+      R15         REGSYM    ---      BYTE      use_comp
+      00FF25B3H   LINE      CODE     ---       #173
+      00FF25B7H   LINE      CODE     ---       #175
+      00FF25BAH   LINE      CODE     ---       #176
+      00FF25BEH   LINE      CODE     ---       #178
+      00FF25CBH   LINE      CODE     ---       #179
+      00FF25D3H   LINE      CODE     ---       #180
+      00FF25D5H   LINE      CODE     ---       #181
+      00FF25D7H   LINE      CODE     ---       #184
+      00FF25E4H   LINE      CODE     ---       #185
+      00FF25ECH   LINE      CODE     ---       #186
+      00FF25F9H   LINE      CODE     ---       #187
+      00FF25F9H   LINE      CODE     ---       #188
+      00FF25FBH   LINE      CODE     ---       #189
+      00FF25FEH   LINE      CODE     ---       #192
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF264FH   BLOCK     CODE     ---       LVL=0
+      R15         REGSYM    ---      BYTE      use_comp
+      00FF264FH   LINE      CODE     ---       #201
+      00FF2653H   LINE      CODE     ---       #203
+      00FF2656H   LINE      CODE     ---       #204
+      00FF265AH   LINE      CODE     ---       #206
+      00FF2666H   LINE      CODE     ---       #207
+      00FF266FH   LINE      CODE     ---       #208
+      00FF2671H   LINE      CODE     ---       #209
+      00FF2673H   LINE      CODE     ---       #212
+      00FF267FH   LINE      CODE     ---       #213
+      00FF2688H   LINE      CODE     ---       #214
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 52
+
+
+      00FF2695H   LINE      CODE     ---       #215
+      00FF2695H   LINE      CODE     ---       #216
+      00FF2697H   LINE      CODE     ---       #217
+      00FF269AH   LINE      CODE     ---       #220
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF26EBH   BLOCK     CODE     ---       LVL=0
+      R15         REGSYM    ---      BYTE      use_comp
+      00FF26EBH   LINE      CODE     ---       #229
+      00FF26EFH   LINE      CODE     ---       #231
+      00FF26F2H   LINE      CODE     ---       #232
+      00FF26F6H   LINE      CODE     ---       #234
+      00FF2702H   LINE      CODE     ---       #235
+      00FF270BH   LINE      CODE     ---       #236
+      00FF270DH   LINE      CODE     ---       #237
+      00FF270FH   LINE      CODE     ---       #240
+      00FF271BH   LINE      CODE     ---       #241
+      00FF2724H   LINE      CODE     ---       #242
+      00FF2731H   LINE      CODE     ---       #243
+      00FF2731H   LINE      CODE     ---       #244
+      00FF2733H   LINE      CODE     ---       #245
+      00FF2736H   LINE      CODE     ---       #246
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF2905H   BLOCK     CODE     ---       LVL=0
+      WR4         REGSYM    ---      WORD      duty
+      00FF2907H   BLOCK     CODE     NEAR LAB  LVL=1
+      R2          REGSYM    ---      BYTE      temp_h
+      R3          REGSYM    ---      BYTE      temp_l
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF2905H   LINE      CODE     ---       #279
+      00FF2907H   LINE      CODE     ---       #280
+      00FF2907H   LINE      CODE     ---       #283
+      00FF2909H   LINE      CODE     ---       #284
+      00FF290BH   LINE      CODE     ---       #286
+      00FF2916H   LINE      CODE     ---       #287
+      00FF291DH   LINE      CODE     ---       #289
+      00FF2924H   LINE      CODE     ---       #290
+      00FF292BH   LINE      CODE     ---       #292
+      00FF2932H   LINE      CODE     ---       #293
+      00FF2939H   LINE      CODE     ---       #295
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF1A5CH   BLOCK     CODE     ---       LVL=0
+      00FF1A5CH   LINE      CODE     ---       #304
+      00FF1A5EH   LINE      CODE     ---       #306
+      00FF1A60H   LINE      CODE     ---       #307
+      00FF1A62H   LINE      CODE     ---       #308
+      00FF1A64H   LINE      CODE     ---       #309
+      00FF1A66H   LINE      CODE     ---       #310
+      00FF1A68H   LINE      CODE     ---       #311
+      00FF1A6AH   LINE      CODE     ---       #314
+      00FF1A75H   LINE      CODE     ---       #315
+      00FF1A80H   LINE      CODE     ---       #316
+      00FF1A8BH   LINE      CODE     ---       #317
+      00FF1A96H   LINE      CODE     ---       #318
+      00FF1AA1H   LINE      CODE     ---       #319
+      00FF1AACH   LINE      CODE     ---       #322
+      00FF1AB8H   LINE      CODE     ---       #323
+      00FF1AC3H   LINE      CODE     ---       #324
+      00FF1AD0H   LINE      CODE     ---       #325
+      00FF1AD7H   LINE      CODE     ---       #326
+      00FF1ADEH   LINE      CODE     ---       #327
+      00FF1AE5H   LINE      CODE     ---       #330
+      00FF1AEFH   LINE      CODE     ---       #332
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 53
+
+
+      00FF1AF9H   LINE      CODE     ---       #333
+      00FF1B02H   LINE      CODE     ---       #334
+      00FF1B09H   LINE      CODE     ---       #335
+      00FF1B11H   LINE      CODE     ---       #337
+      00FF1B1BH   LINE      CODE     ---       #338
+      00FF1B24H   LINE      CODE     ---       #339
+      00FF1B2BH   LINE      CODE     ---       #340
+      00FF1B33H   LINE      CODE     ---       #342
+      00FF1B3CH   LINE      CODE     ---       #343
+      00FF1B44H   LINE      CODE     ---       #344
+      00FF1B4BH   LINE      CODE     ---       #345
+      00FF1B53H   LINE      CODE     ---       #351
+      00FF1B5BH   LINE      CODE     ---       #352
+      00FF1B62H   LINE      CODE     ---       #355
+      00FF1B6BH   LINE      CODE     ---       #356
+      00FF1B74H   LINE      CODE     ---       #358
+      00FF1B7DH   LINE      CODE     ---       #359
+      00FF1B86H   LINE      CODE     ---       #360
+      00FF1B8FH   LINE      CODE     ---       #363
+      00FF1B91H   LINE      CODE     ---       #364
+      00FF1B93H   LINE      CODE     ---       #365
+      00FF1B95H   LINE      CODE     ---       #366
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       signal_input
+      00FF22EBH   PUBLIC    CODE     ---       pwm_input_init
+      00FF191EH   PUBLIC    CODE     ---       pwmb_isr
+      00000128H   PUBLIC    EDATA    ---       pwmin
+      00000132H   PUBLIC    EDATA    BYTE      pwm_input_timeout_count
+      000000D0H   SFRSYM    DATA     BYTE      PSW
+      0000009DH   SFRSYM    DATA     BYTE      IRCBAND
+      00000097H   SFRSYM    DATA     BYTE      AUXR2
+      000000EFH   SFRSYM    DATA     BYTE      AUXINTIF
+      000000FDH   SFRSYM    DATA     BYTE      S4CON
+      000000ACH   SFRSYM    DATA     BYTE      S3CON
+      0000009AH   SFRSYM    DATA     BYTE      S2CON
+      000000B7H   SFRSYM    DATA     BYTE      IPH
+      000000CDH   SFRSYM    DATA     BYTE      SPSTAT
+      000000DDH   SFRSYM    DATA     BYTE      T4T3M
+      000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
+      000000DFH   SFRSYM    DATA     BYTE      IP3
+      000000F4H   SFRSYM    DATA     BYTE      USBCON
+      000000B5H   SFRSYM    DATA     BYTE      IP2
+      000000FFH   SFRSYM    DATA     BYTE      RSTCFG
+      000000F9H   SFRSYM    DATA     BYTE      LINICR
+      0000008EH   SFRSYM    DATA     BYTE      AUXR
+      000000AFH   SFRSYM    DATA     BYTE      IE2
+      00000088H   SFRSYM    DATA     BYTE      TCON
+      00000098H   SFRSYM    DATA     BYTE      SCON
+      000000F1H   SFRSYM    DATA     BYTE      CANICR
+      00000087H   SFRSYM    DATA     BYTE      PCON
+      000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+      000000E7H   SFRSYM    DATA     BYTE      CMPCR2
+      000000E6H   SFRSYM    DATA     BYTE      CMPCR1
+      000000B8H   SFRSYM    DATA     BYTE      IP
+      0000008FH   SFRSYM    DATA     BYTE      INTCLKO
+      000000EEH   SFRSYM    DATA     BYTE      IP3H
+      000000B6H   SFRSYM    DATA     BYTE      IP2H
+      000000A8H   SFRSYM    DATA     BYTE      IE
+      000000BBH   SFRSYM    DATA     BYTE      P_SW3
+      000000BAH   SFRSYM    DATA     BYTE      P_SW2
+      000000A2H   SFRSYM    DATA     BYTE      P_SW1
+      000000CEH   SFRSYM    DATA     BYTE      SPCTL
+      000000F8H   SFRSYM    DATA     BYTE      P7
+      000000E8H   SFRSYM    DATA     BYTE      P6
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 54
+
+
+      000000C8H   SFRSYM    DATA     BYTE      P5
+      000000C0H   SFRSYM    DATA     BYTE      P4
+      000000B0H   SFRSYM    DATA     BYTE      P3
+      000000A0H   SFRSYM    DATA     BYTE      P2
+      00000090H   SFRSYM    DATA     BYTE      P1
+      00000080H   SFRSYM    DATA     BYTE      P0
+
+      00FF191EH   BLOCK     CODE     ---       LVL=0
+      00FF192AH   BLOCK     CODE     NEAR LAB  LVL=1
+      WR6         REGSYM    ---      WORD      temp
+      ---         BLOCKEND  ---      ---       LVL=1
+      00FF191EH   LINE      CODE     ---       #39
+      00FF192AH   LINE      CODE     ---       #40
+      00FF192AH   LINE      CODE     ---       #42
+      00FF1938H   LINE      CODE     ---       #44
+      00FF195AH   LINE      CODE     ---       #45
+      00FF195EH   LINE      CODE     ---       #48
+      00FF1983H   LINE      CODE     ---       #49
+      00FF1983H   LINE      CODE     ---       #51
+      00FF198CH   LINE      CODE     ---       #53
+      00FF19AEH   LINE      CODE     ---       #54
+      00FF19B2H   LINE      CODE     ---       #57
+      00FF19C2H   LINE      CODE     ---       #60
+      00FF19CAH   LINE      CODE     ---       #62
+      00FF19DAH   LINE      CODE     ---       #65
+      00FF19DCH   LINE      CODE     ---       #66
+      00FF19DEH   LINE      CODE     ---       #69
+      00FF19E8H   LINE      CODE     ---       #71
+      00FF19F0H   LINE      CODE     ---       #72
+      00FF19F0H   LINE      CODE     ---       #75
+      00FF19F8H   LINE      CODE     ---       #77
+      00FF19FEH   LINE      CODE     ---       #79
+      00FF1A00H   LINE      CODE     ---       #80
+      00FF1A00H   LINE      CODE     ---       #81
+      00FF1A04H   LINE      CODE     ---       #82
+      00FF1A04H   LINE      CODE     ---       #84
+      00FF1A09H   LINE      CODE     ---       #85
+      00FF1A09H   LINE      CODE     ---       #88
+      00FF1A1EH   LINE      CODE     ---       #89
+      00FF1A1EH   LINE      CODE     ---       #91
+      00FF1A24H   LINE      CODE     ---       #93
+      00FF1A28H   LINE      CODE     ---       #99
+      00FF1A32H   LINE      CODE     ---       #101
+      00FF1A40H   LINE      CODE     ---       #103
+      00FF1A45H   LINE      CODE     ---       #105
+      00FF1A4BH   LINE      CODE     ---       #106
+      00FF1A4FH   LINE      CODE     ---       #107
+      00FF1A4FH   LINE      CODE     ---       #109
+      00FF1A4FH   LINE      CODE     ---       #110
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF22EBH   BLOCK     CODE     ---       LVL=0
+      00FF22EBH   LINE      CODE     ---       #120
+      00FF22EBH   LINE      CODE     ---       #122
+      00FF22F8H   LINE      CODE     ---       #123
+      00FF2301H   LINE      CODE     ---       #124
+      00FF230AH   LINE      CODE     ---       #130
+      00FF2313H   LINE      CODE     ---       #132
+      00FF231BH   LINE      CODE     ---       #133
+      00FF2339H   LINE      CODE     ---       #134
+      00FF2342H   LINE      CODE     ---       #135
+      00FF234BH   LINE      CODE     ---       #136
+      00FF2354H   LINE      CODE     ---       #138
+      00FF235AH   LINE      CODE     ---       #139
+      00FF235EH   LINE      CODE     ---       #140
+L251 LINKER/LOCATER V4.66.93.0                                                        01/30/2026  01:31:50  PAGE 55
+
+
+      00FF2362H   LINE      CODE     ---       #141
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       ?C?FPMUL
+      00FF00DEH   PUBLIC    CODE     ---       ?C?FPMUL
+
+      ---         MODULE    ---      ---       ?C?FPDIV
+      00FF017EH   PUBLIC    CODE     ---       ?C?FPDIV
+
+      ---         MODULE    ---      ---       ?C?FCAST
+      00FF0209H   PUBLIC    CODE     NEAR LAB  ?C?FCASTC
+      00FF0204H   PUBLIC    CODE     NEAR LAB  ?C?FCASTI
+      00FF01FFH   PUBLIC    CODE     NEAR LAB  ?C?FCASTL
+
+      ---         MODULE    ---      ---       ?C?CASTF
+      00FF023CH   PUBLIC    CODE     NEAR LAB  ?C?CASTF
+
+      ---         MODULE    ---      ---       SPRINTF
+      00000128H   PUBLIC    EDATA    ---       ?SPRINTF?BYTE
+      00FF0279H   PUBLIC    CODE     NEAR LAB  SPRINTF
+
+      ---         MODULE    ---      ---       ?C?FPGETOPN
+      00FF0299H   PUBLIC    CODE     ---       ?C?FPGETOPN2
+      00FF02D6H   PUBLIC    CODE     ---       ?C?FPNANRESULT
+      00FF02DEH   PUBLIC    CODE     ---       ?C?FPOVERFLOW
+      00FF02B2H   PUBLIC    CODE     ---       ?C?FPRESULT
+      00FF02C8H   PUBLIC    CODE     ---       ?C?FPRESULT2
+      00FF02DBH   PUBLIC    CODE     ---       ?C?FPUNDERFLOW
+
+      ---         MODULE    ---      ---       ?C?PRNFMT
+      00FF0317H   PUBLIC    CODE     ---       ?C?PRNFMT
+
+      ---         MODULE    ---      ---       ?C?FPCONVERT
+      00FF0734H   PUBLIC    CODE     ---       ?C?FPCONVERT
+      00FF07ECH   PUBLIC    CODE     ---       ?C?FPROUND
+
+      ---         MODULE    ---      ---       ?C?FTNPWR
+      00FF085FH   PUBLIC    CODE     ---       ?C?FTNPWR
+
+      ---         MODULE    ---      ---       ?C?INITEDATA
+      00FF27A8H   PUBLIC    CODE     ---       ?C?INITEDATA
+
+      ---         MODULE    ---      ---       ?C?LMUL
+      00FF0896H   PUBLIC    CODE     ---       ?C?LMUL
+
+      ---         MODULE    ---      ---       ?C?LIMUL
+      00FF08A7H   PUBLIC    CODE     ---       ?C?LIMUL
+
+      ---         MODULE    ---      ---       ?C?ULDIV
+      00FF08B2H   PUBLIC    CODE     NEAR LAB  ?C?ULDIV
+      00FF08B0H   PUBLIC    CODE     NEAR LAB  ?C?ULIDIV
+
+      ---         MODULE    ---      ---       ?C?SLDIV
+      00FF0903H   PUBLIC    CODE     NEAR LAB  ?C?SLDIV
+
+      ---         MODULE    ---      ---       ?C?BMOVENP
+      00FF0939H   PUBLIC    CODE     ---       ?C?BMOVENP
+      00FF0937H   PUBLIC    CODE     ---       ?C?BMOVENP8
+
+      ---         MODULE    ---      ---       ?C?INITEDATA_END
+      00FF2E80H   PUBLIC    HCONST   WORD      ?C?INITEDATA_END
+
+Program Size: data=8.0 edata+hdata=2388 xdata=6 const=913 code=10985
+L251 RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)
